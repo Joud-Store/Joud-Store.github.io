@@ -1377,7 +1377,10 @@ body {
 }
 .joud-gimg {
   border-radius: 2px;
-  background: #bfbdb5;
+  background: #c9c7c0 !important;
+}
+.joud-gimgbtn {
+  background: #c9c7c0 !important;
 }
 .joud-gname {
   font-family: "Noto Naskh Arabic", serif;
