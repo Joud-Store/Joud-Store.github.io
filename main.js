@@ -16031,7 +16031,7 @@ Error generating stack: ` + i.message + `
     const ship = gov.p;
     const total = subtotal + ship;
     const deposit = Math.round(total / 2);
-    const dueNow = pay === "cod" ? 0 : pay === "insta_half" ? deposit : total;
+    const dueNow = pay === "insta_half" ? deposit : total;
     const dueLater = total - dueNow;
     const itemLines = items.map((i, n) => {
       let line = n + 1 + ") " + i.name + "\n\u0627\u0644\u0643\u0645\u064A\u0629: " + i.q + "\n\u0627\u0644\u0633\u0639\u0631: " + num(i.cur) + " \u062C\u0646\u064A\u0647 \u0644\u0644\u0642\u0637\u0639\u0629 = " + num(i.cur) * i.q + " \u062C\u0646\u064A\u0647";
@@ -16051,9 +16051,7 @@ Error generating stack: ` + i.message + `
       ""
     ];
     {
-      if (pay === "cod") {
-        parts.push("\u0637\u0631\u064A\u0642\u0629 \u0627\u0644\u062F\u0641\u0639: \u0643\u0627\u0634 \u0639\u0646\u062F \u0627\u0644\u0627\u0633\u062A\u0644\u0627\u0645 \u2014 \u0627\u0644\u0645\u0628\u0644\u063A \u0643\u0627\u0645\u0644 " + total + " \u062C\u0646\u064A\u0647 \u0644\u0644\u0645\u0646\u062F\u0648\u0628", "\u0645\u0641\u064A\u0634 \u062A\u062D\u0648\u064A\u0644 \u0627\u0646\u0633\u062A\u0627\u0628\u0627\u064A \u0648\u0644\u0627 \u062F\u064A\u0628\u0648\u0632\u064A\u062A");
-      } else if (pay === "insta_half") {
+      if (pay === "insta_half") {
         parts.push("\u0637\u0631\u064A\u0642\u0629 \u0627\u0644\u062F\u0641\u0639: \u062F\u064A\u0628\u0648\u0632\u064A\u062A 50% \u0628\u062A\u062D\u0648\u064A\u0644 \u0627\u0646\u0633\u062A\u0627\u0628\u0627\u064A \u0639\u0644\u0649 " + INSTAPAY, "\u0627\u0644\u0645\u0637\u0644\u0648\u0628 \u062A\u062D\u0648\u064A\u0644\u0647 \u062F\u0644\u0648\u0642\u062A\u064A: " + dueNow + " \u062C\u0646\u064A\u0647", "\u0627\u0628\u0639\u062A\u064A\u0644\u0646\u0627 \u0635\u0648\u0631\u0629 \u0627\u0644\u062A\u062D\u0648\u064A\u0644 \u0647\u0646\u0627", "\u0627\u0644\u0645\u062A\u0628\u0642\u064A \u0643\u0627\u0634 \u0639\u0646\u062F \u0627\u0644\u0627\u0633\u062A\u0644\u0627\u0645: " + dueLater + " \u062C\u0646\u064A\u0647");
       } else {
         parts.push("\u0637\u0631\u064A\u0642\u0629 \u0627\u0644\u062F\u0641\u0639: \u062A\u062D\u0648\u064A\u0644 \u0627\u0646\u0633\u062A\u0627\u0628\u0627\u064A \u0639\u0644\u0649 " + INSTAPAY + " \u2014 \u0627\u0644\u0645\u0628\u0644\u063A \u0643\u0627\u0645\u0644", "\u0627\u0644\u0645\u0637\u0644\u0648\u0628 \u062A\u062D\u0648\u064A\u0644\u0647 \u062F\u0644\u0648\u0642\u062A\u064A: " + total + " \u062C\u0646\u064A\u0647", "\u0627\u0628\u0639\u062A\u064A\u0644\u0646\u0627 \u0635\u0648\u0631\u0629 \u0627\u0644\u062A\u062D\u0648\u064A\u0644 \u0647\u0646\u0627", "\u0645\u0641\u064A\u0634 \u0645\u0628\u0644\u063A \u0645\u062A\u0628\u0642\u064A \u0639\u0646\u062F \u0627\u0644\u0627\u0633\u062A\u0644\u0627\u0645");
@@ -16139,7 +16137,7 @@ Error generating stack: ` + i.message + `
     const ship = gov ? gov.p : 0;
     const grand = total + ship;
     const deposit = Math.round(grand / 2);
-    const dueNow = pay === "cod" ? 0 : pay === "insta_half" ? deposit : grand;
+    const dueNow = pay === "insta_half" ? deposit : grand;
     const dueLater = grand - dueNow;
     const SEG = 50;
     const [pageH, setPageH] = import_react.default.useState(0);
@@ -16267,20 +16265,9 @@ Error generating stack: ` + i.message + `
             gov ? " (" + deposit + " \u062C\u0646\u064A\u0647)" : "",
             " \u0648\u0627\u0644\u0628\u0627\u0642\u064A \u0643\u0627\u0634 \u0639\u0646\u062F \u0627\u0644\u0627\u0633\u062A\u0644\u0627\u0645"
           ] })
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", { className: pay === "cod" ? "on" : "", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", { type: "radio", name: "joud-pay", checked: pay === "cod", onChange: () => setPay("cod") }),
-          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
-            "\u0643\u0627\u0634 \u0639\u0646\u062F \u0627\u0644\u0627\u0633\u062A\u0644\u0627\u0645 \u2014 \u0627\u0644\u0645\u0628\u0644\u063A \u0643\u0627\u0645\u0644",
-            gov ? " (" + grand + " \u062C\u0646\u064A\u0647)" : ""
-          ] })
         ] })
       ] }),
-      pay === "cod" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-insta", children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "joud-dues", children: [
-        "\u0647\u062A\u062F\u0641\u0639\u064A ",
-        grand,
-        " \u062C\u0646\u064A\u0647 \u0643\u0627\u0634 \u0644\u0644\u0645\u0646\u062F\u0648\u0628 \u0639\u0646\u062F \u0627\u0644\u0627\u0633\u062A\u0644\u0627\u0645. \u0645\u0641\u064A\u0634 \u062A\u062D\u0648\u064A\u0644 \u0627\u0646\u0633\u062A\u0627\u0628\u0627\u064A \u0648\u0644\u0627 \u062F\u064A\u0628\u0648\u0632\u064A\u062A."
-      ] }) }) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "joud-insta", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "joud-insta", children: [
         /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "joud-instanum", children: [
           "\u0627\u0646\u0633\u062A\u0627\u0628\u0627\u064A: ",
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("b", { dir: "ltr", children: INSTAPAY })
