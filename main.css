@@ -1263,7 +1263,7 @@ body {
 }
 :root {
   --n-bg:#131f33;
-  --n-card:#eceae4;
+  --n-card:#c9c7c0;
   --n-ink:#1b2430;
   --n-gold:#c9a44c;
   --n-gold2:#8a6a24;
@@ -1377,7 +1377,7 @@ body {
 }
 .joud-gimg {
   border-radius: 2px;
-  background: #dedbd3;
+  background: #bfbdb5;
 }
 .joud-gname {
   font-family: "Noto Naskh Arabic", serif;
@@ -1450,7 +1450,7 @@ body {
   border-radius: 2px !important;
 }
 .joud-gal {
-  background: #f2efe7 !important;
+  background: #d9d6cf !important;
   border: 1px solid var(--n-line) !important;
   border-radius: 3px !important;
 }
