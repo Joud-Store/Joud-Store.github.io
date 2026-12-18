@@ -16347,17 +16347,42 @@ Error generating stack: ` + i.message + `
     { name: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647", price: "270 \u062C\u0646\u064A\u0647", cur: "270 \u062C\u0646\u064A\u0647", img: kfa_1_default2, photos: [{ src: kfa_1_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 9" }, { src: kfa_2_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 2 \u0645\u0646 9" }, { src: kfa_3_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 3 \u0645\u0646 9" }, { src: kfa_4_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 4 \u0645\u0646 9" }, { src: kfa_5_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 5 \u0645\u0646 9" }, { src: kfa_6_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 6 \u0645\u0646 9" }, { src: kfa_7_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 7 \u0645\u0646 9" }, { src: kfa_8_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 8 \u0645\u0646 9" }, { src: kfa_9_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 9 \u0645\u0646 9" }] },
     { name: "\u062C\u0644 \u0628\u0628\u0646\u062F\u0627\u0646\u0647", price: "150 \u062C\u0646\u064A\u0647", cur: "150 \u062C\u0646\u064A\u0647", img: drs_1_default2, photos: [{ src: drs_1_default, alt: "\u062C\u0644 \u0628\u0628\u0646\u062F\u0627\u0646\u0647\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 3" }, { src: drs_2_default, alt: "\u062C\u0644 \u0628\u0628\u0646\u062F\u0627\u0646\u0647\u060C \u062C\u062F\u0648\u0644 \u0627\u0644\u0623\u0644\u0648\u0627\u0646 \u0645\u0631\u0642\u0645 \u0645\u0646 1 \u0644\u0640 24" }, { src: drs_3_default, alt: "\u062C\u0644 \u0628\u0628\u0646\u062F\u0627\u0646\u0647\u060C \u0635\u0648\u0631\u0629 3 \u0645\u0646 3" }] }
   ];
+  var BAG_COLORS = [
+    "\u0643\u0627\u0631\u0648 \u0623\u0633\u0648\u062F",
+    "\u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0633\u0648\u062F",
+    "\u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0628\u0646\u064A",
+    "\u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0628\u064A\u062C",
+    "\u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0623\u0633\u0648\u062F",
+    "\u0643\u0627\u0631\u0648 \u0628\u0646\u064A",
+    "\u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0646\u0628\u064A\u062A\u064A",
+    "\u0623\u0633\u0648\u062F",
+    "\u0631\u0645\u0627\u062F\u064A \u0628\u062D\u0632\u0627\u0645 \u0628\u0646\u064A",
+    "\u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0648\u0641 \u0648\u0627\u064A\u062A"
+  ];
   var BAG_PRODUCTS = [
-    { id: "g1", name: "\u0634\u0646\u0637\u0629 \u0643\u0627\u0631\u0648 \u0623\u0633\u0648\u062F", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_01_default2, photos: [{ src: bag_01_default, alt: "\u0634\u0646\u0637\u0629 \u0643\u0627\u0631\u0648 \u0623\u0633\u0648\u062F\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
-    { id: "g2", name: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0633\u0648\u062F", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_02_default2, photos: [{ src: bag_02_default, alt: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0633\u0648\u062F\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
-    { id: "g3", name: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0628\u0646\u064A", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_03_default2, photos: [{ src: bag_03_default, alt: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0628\u0646\u064A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
-    { id: "g4", name: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0628\u064A\u062C", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_04_default2, photos: [{ src: bag_04_default, alt: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0628\u064A\u062C\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
-    { id: "g5", name: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0623\u0633\u0648\u062F", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_05_default2, photos: [{ src: bag_05_default, alt: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0623\u0633\u0648\u062F\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
-    { id: "g6", name: "\u0634\u0646\u0637\u0629 \u0643\u0627\u0631\u0648 \u0628\u0646\u064A", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_06_default2, photos: [{ src: bag_06_default, alt: "\u0634\u0646\u0637\u0629 \u0643\u0627\u0631\u0648 \u0628\u0646\u064A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
-    { id: "g7", name: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0646\u0628\u064A\u062A\u064A", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_07_default2, photos: [{ src: bag_07_default, alt: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0646\u0628\u064A\u062A\u064A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
-    { id: "g8", name: "\u0634\u0646\u0637\u0629 \u0623\u0633\u0648\u062F", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_08_default2, photos: [{ src: bag_08_default, alt: "\u0634\u0646\u0637\u0629 \u0623\u0633\u0648\u062F\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
-    { id: "g9", name: "\u0634\u0646\u0637\u0629 \u0631\u0645\u0627\u062F\u064A \u0628\u062D\u0632\u0627\u0645 \u0628\u0646\u064A", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_09_default2, photos: [{ src: bag_09_default, alt: "\u0634\u0646\u0637\u0629 \u0631\u0645\u0627\u062F\u064A \u0628\u062D\u0632\u0627\u0645 \u0628\u0646\u064A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
-    { id: "g10", name: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0648\u0641 \u0648\u0627\u064A\u062A", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_10_default2, photos: [{ src: bag_10_default, alt: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0648\u0641 \u0648\u0627\u064A\u062A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] }
+    {
+      id: "g1",
+      name: "\u0634\u0646\u0637\u0629",
+      badge: "Best Seller",
+      price: "250 \u062C\u0646\u064A\u0647",
+      cur: "250 \u062C\u0646\u064A\u0647",
+      img: bag_01_default2,
+      photos: [{ src: bag_01_default, alt: "\u0634\u0646\u0637\u0629 \u0643\u0627\u0631\u0648 \u0623\u0633\u0648\u062F" }, { src: bag_02_default, alt: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0633\u0648\u062F" }, { src: bag_03_default, alt: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0628\u0646\u064A" }, { src: bag_04_default, alt: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0628\u064A\u062C" }, { src: bag_05_default, alt: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0623\u0633\u0648\u062F" }, { src: bag_06_default, alt: "\u0634\u0646\u0637\u0629 \u0643\u0627\u0631\u0648 \u0628\u0646\u064A" }, { src: bag_07_default, alt: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0646\u0628\u064A\u062A\u064A" }, { src: bag_08_default, alt: "\u0634\u0646\u0637\u0629 \u0623\u0633\u0648\u062F" }, { src: bag_09_default, alt: "\u0634\u0646\u0637\u0629 \u0631\u0645\u0627\u062F\u064A \u0628\u062D\u0632\u0627\u0645 \u0628\u0646\u064A" }, { src: bag_10_default, alt: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0648\u0641 \u0648\u0627\u064A\u062A" }],
+      note: ["Size:42x27"],
+      options: { label: "\u0627\u0644\u0644\u0648\u0646", values: BAG_COLORS, noun: "\u0627\u0644\u0644\u0648\u0646" },
+      byValue: {
+        "\u0643\u0627\u0631\u0648 \u0623\u0633\u0648\u062F": { src: bag_01_default, thumb: bag_01_default2, alt: "\u0634\u0646\u0637\u0629 \u0643\u0627\u0631\u0648 \u0623\u0633\u0648\u062F" },
+        "\u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0633\u0648\u062F": { src: bag_02_default, thumb: bag_02_default2, alt: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0633\u0648\u062F" },
+        "\u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0628\u0646\u064A": { src: bag_03_default, thumb: bag_03_default2, alt: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0628\u0646\u064A" },
+        "\u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0628\u064A\u062C": { src: bag_04_default, thumb: bag_04_default2, alt: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0628\u064A\u062C" },
+        "\u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0623\u0633\u0648\u062F": { src: bag_05_default, thumb: bag_05_default2, alt: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0623\u0633\u0648\u062F" },
+        "\u0643\u0627\u0631\u0648 \u0628\u0646\u064A": { src: bag_06_default, thumb: bag_06_default2, alt: "\u0634\u0646\u0637\u0629 \u0643\u0627\u0631\u0648 \u0628\u0646\u064A" },
+        "\u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0646\u0628\u064A\u062A\u064A": { src: bag_07_default, thumb: bag_07_default2, alt: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0646\u0628\u064A\u062A\u064A" },
+        "\u0623\u0633\u0648\u062F": { src: bag_08_default, thumb: bag_08_default2, alt: "\u0634\u0646\u0637\u0629 \u0623\u0633\u0648\u062F" },
+        "\u0631\u0645\u0627\u062F\u064A \u0628\u062D\u0632\u0627\u0645 \u0628\u0646\u064A": { src: bag_09_default, thumb: bag_09_default2, alt: "\u0634\u0646\u0637\u0629 \u0631\u0645\u0627\u062F\u064A \u0628\u062D\u0632\u0627\u0645 \u0628\u0646\u064A" },
+        "\u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0648\u0641 \u0648\u0627\u064A\u062A": { src: bag_10_default, thumb: bag_10_default2, alt: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0648\u0641 \u0648\u0627\u064A\u062A" }
+      }
+    }
   ];
   var WA = "201030433284";
   var num = (s) => s ? parseInt(s.replace(/[^0-9]/g, ""), 10) || 0 : 0;
@@ -16442,8 +16467,11 @@ Error generating stack: ` + i.message + `
       const optPrice = optIdx >= 0 ? p.options.prices[optIdx] : null;
       const shownPrice = optPrice || p.price;
       const blocked = !!(p.options || p.letter) && !chosen;
+      const vp2 = p.byValue && chosen ? p.byValue[chosen] : null;
+      const cardImg = vp2 ? vp2.thumb : p.img;
+      const cardAlt = vp2 ? vp2.alt : p.name;
       nodes.push(/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "joud-gcard", children: [
-        p.img ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "joud-gimgbtn", onClick: () => setOpen(open === k ? null : k), "aria-label": p.name, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { className: "joud-gimg", src: p.img, alt: p.name, width: "420", height: "525", decoding: "async" }) }) : null,
+        cardImg ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "joud-gimgbtn", onClick: () => setOpen(open === k ? null : k), "aria-label": cardAlt, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { className: "joud-gimg", src: cardImg, alt: cardAlt, width: "420", height: "525", decoding: "async" }) }) : null,
         p.tag ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "joud-tag", children: p.tag }) : null,
         p.badge ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "joud-new", children: p.badge }) : null,
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-gname", children: p.name }),
@@ -16470,9 +16498,12 @@ Error generating stack: ` + i.message + `
       if (rowEnd) {
         const row = items.slice(i % 2 === 1 ? i - 1 : i, i + 1).find((q) => pkey(q) === open);
         if (row && row.photos) {
+          const rc2 = opts[pkey(row)] || "";
+          const rv = row.byValue && rc2 ? row.byValue[rc2] : null;
+          const gal = rv ? [{ src: rv.src, alt: rv.alt }, ...row.photos.filter((ph) => ph.src !== rv.src)] : row.photos;
           nodes.push(/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "joud-gal", ref: galRef, children: [
             /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "joud-galx", onClick: () => setOpen(null), children: "\u0625\u063A\u0644\u0627\u0642" }),
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-galstrip", children: row.photos.map((ph, k3) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { src: ph.src, alt: ph.alt, decoding: "async" }, k3)) })
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-galstrip", children: gal.map((ph, k3) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { src: ph.src, alt: ph.alt, decoding: "async" }, k3)) })
           ] }, "gal-" + pkey(row)));
         }
       }
