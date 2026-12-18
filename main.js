@@ -15216,7 +15216,7 @@ Error generating stack: ` + i.message + `
   var b2_26_default2 = "./assets/BWSC5SXR.jpg";
 
   // src/photos/t/b2-27.jpg
-  var b2_27_default = "./assets/SUG65N36.jpg";
+  var b2_27_default = "./assets/6NNFOXJ4.jpg";
 
   // src/photos/b2-27.jpg
   var b2_27_default2 = "./assets/G7XCREC6.jpg";
