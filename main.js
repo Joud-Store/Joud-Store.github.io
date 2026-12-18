@@ -16058,6 +16058,66 @@ Error generating stack: ` + i.message + `
   // src/photos/h1-4.jpg
   var h1_4_default = "./assets/PO53LLB2.jpg";
 
+  // src/photos/bag-01.jpg
+  var bag_01_default = "./assets/P2IS6GXN.jpg";
+
+  // src/photos/t/bag-01.jpg
+  var bag_01_default2 = "./assets/3P6QWSY2.jpg";
+
+  // src/photos/bag-02.jpg
+  var bag_02_default = "./assets/F76BOAVG.jpg";
+
+  // src/photos/t/bag-02.jpg
+  var bag_02_default2 = "./assets/ATAU3DNA.jpg";
+
+  // src/photos/bag-03.jpg
+  var bag_03_default = "./assets/5DQ5SPOT.jpg";
+
+  // src/photos/t/bag-03.jpg
+  var bag_03_default2 = "./assets/FW2KA2YY.jpg";
+
+  // src/photos/bag-04.jpg
+  var bag_04_default = "./assets/PWCPH7S6.jpg";
+
+  // src/photos/t/bag-04.jpg
+  var bag_04_default2 = "./assets/RQT3HXOJ.jpg";
+
+  // src/photos/bag-05.jpg
+  var bag_05_default = "./assets/6NDHBAIH.jpg";
+
+  // src/photos/t/bag-05.jpg
+  var bag_05_default2 = "./assets/37FGNGE4.jpg";
+
+  // src/photos/bag-06.jpg
+  var bag_06_default = "./assets/RZXZNNVX.jpg";
+
+  // src/photos/t/bag-06.jpg
+  var bag_06_default2 = "./assets/QDBZ4CBC.jpg";
+
+  // src/photos/bag-07.jpg
+  var bag_07_default = "./assets/K4ENKUBX.jpg";
+
+  // src/photos/t/bag-07.jpg
+  var bag_07_default2 = "./assets/GH3BWH5X.jpg";
+
+  // src/photos/bag-08.jpg
+  var bag_08_default = "./assets/DFLJLTS6.jpg";
+
+  // src/photos/t/bag-08.jpg
+  var bag_08_default2 = "./assets/3ZAOPLQ2.jpg";
+
+  // src/photos/bag-09.jpg
+  var bag_09_default = "./assets/Y2ZZK3MB.jpg";
+
+  // src/photos/t/bag-09.jpg
+  var bag_09_default2 = "./assets/PXLDWWHL.jpg";
+
+  // src/photos/bag-10.jpg
+  var bag_10_default = "./assets/PX5AV5IH.jpg";
+
+  // src/photos/t/bag-10.jpg
+  var bag_10_default2 = "./assets/N5GWYADW.jpg";
+
   // src/App.tsx
   var import_jsx_runtime = __toESM(require_jsx_runtime());
   var ORDER_URL = "https://wa.me/201030433284?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%21%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AC%D9%88%D8%AF%3A%0A%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%3A%0A%D8%A7%D9%84%D8%A7%D8%B3%D9%85%3A%0A%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86%3A%0A%D8%B1%D9%82%D9%85%20%D8%A7%D9%84%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84%3A%0A%D8%B1%D9%82%D9%85%20%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84%20%D8%AA%D8%A7%D9%86%D9%8A%3A";
@@ -16287,6 +16347,18 @@ Error generating stack: ` + i.message + `
     { name: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647", price: "270 \u062C\u0646\u064A\u0647", cur: "270 \u062C\u0646\u064A\u0647", img: kfa_1_default2, photos: [{ src: kfa_1_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 9" }, { src: kfa_2_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 2 \u0645\u0646 9" }, { src: kfa_3_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 3 \u0645\u0646 9" }, { src: kfa_4_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 4 \u0645\u0646 9" }, { src: kfa_5_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 5 \u0645\u0646 9" }, { src: kfa_6_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 6 \u0645\u0646 9" }, { src: kfa_7_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 7 \u0645\u0646 9" }, { src: kfa_8_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 8 \u0645\u0646 9" }, { src: kfa_9_default, alt: "\u0628\u0644\u0627\u0643\u0644\u0627\u0641\u0627 \u0643\u0648\u0641\u064A\u0647\u060C \u0635\u0648\u0631\u0629 9 \u0645\u0646 9" }] },
     { name: "\u062C\u0644 \u0628\u0628\u0646\u062F\u0627\u0646\u0647", price: "150 \u062C\u0646\u064A\u0647", cur: "150 \u062C\u0646\u064A\u0647", img: drs_1_default2, photos: [{ src: drs_1_default, alt: "\u062C\u0644 \u0628\u0628\u0646\u062F\u0627\u0646\u0647\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 3" }, { src: drs_2_default, alt: "\u062C\u0644 \u0628\u0628\u0646\u062F\u0627\u0646\u0647\u060C \u062C\u062F\u0648\u0644 \u0627\u0644\u0623\u0644\u0648\u0627\u0646 \u0645\u0631\u0642\u0645 \u0645\u0646 1 \u0644\u0640 24" }, { src: drs_3_default, alt: "\u062C\u0644 \u0628\u0628\u0646\u062F\u0627\u0646\u0647\u060C \u0635\u0648\u0631\u0629 3 \u0645\u0646 3" }] }
   ];
+  var BAG_PRODUCTS = [
+    { id: "g1", name: "\u0634\u0646\u0637\u0629 \u0643\u0627\u0631\u0648 \u0623\u0633\u0648\u062F", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_01_default2, photos: [{ src: bag_01_default, alt: "\u0634\u0646\u0637\u0629 \u0643\u0627\u0631\u0648 \u0623\u0633\u0648\u062F\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
+    { id: "g2", name: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0633\u0648\u062F", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_02_default2, photos: [{ src: bag_02_default, alt: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0633\u0648\u062F\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
+    { id: "g3", name: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0628\u0646\u064A", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_03_default2, photos: [{ src: bag_03_default, alt: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0628\u0646\u064A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
+    { id: "g4", name: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0628\u064A\u062C", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_04_default2, photos: [{ src: bag_04_default, alt: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0628\u064A\u062C\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
+    { id: "g5", name: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0623\u0633\u0648\u062F", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_05_default2, photos: [{ src: bag_05_default, alt: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0623\u0633\u0648\u062F\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
+    { id: "g6", name: "\u0634\u0646\u0637\u0629 \u0643\u0627\u0631\u0648 \u0628\u0646\u064A", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_06_default2, photos: [{ src: bag_06_default, alt: "\u0634\u0646\u0637\u0629 \u0643\u0627\u0631\u0648 \u0628\u0646\u064A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
+    { id: "g7", name: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0646\u0628\u064A\u062A\u064A", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_07_default2, photos: [{ src: bag_07_default, alt: "\u0634\u0646\u0637\u0629 \u0628\u064A\u062C \u0628\u062D\u0632\u0627\u0645 \u0646\u0628\u064A\u062A\u064A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
+    { id: "g8", name: "\u0634\u0646\u0637\u0629 \u0623\u0633\u0648\u062F", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_08_default2, photos: [{ src: bag_08_default, alt: "\u0634\u0646\u0637\u0629 \u0623\u0633\u0648\u062F\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
+    { id: "g9", name: "\u0634\u0646\u0637\u0629 \u0631\u0645\u0627\u062F\u064A \u0628\u062D\u0632\u0627\u0645 \u0628\u0646\u064A", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_09_default2, photos: [{ src: bag_09_default, alt: "\u0634\u0646\u0637\u0629 \u0631\u0645\u0627\u062F\u064A \u0628\u062D\u0632\u0627\u0645 \u0628\u0646\u064A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] },
+    { id: "g10", name: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0648\u0641 \u0648\u0627\u064A\u062A", badge: "Best Seller", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: bag_10_default2, photos: [{ src: bag_10_default, alt: "\u0634\u0646\u0637\u0629 \u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0648\u0641 \u0648\u0627\u064A\u062A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Size:42x27"] }
+  ];
   var WA = "201030433284";
   var num = (s) => s ? parseInt(s.replace(/[^0-9]/g, ""), 10) || 0 : 0;
   var INSTAPAY = "01030433284";
@@ -16373,6 +16445,7 @@ Error generating stack: ` + i.message + `
       nodes.push(/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "joud-gcard", children: [
         p.img ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "joud-gimgbtn", onClick: () => setOpen(open === k ? null : k), "aria-label": p.name, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { className: "joud-gimg", src: p.img, alt: p.name, width: "420", height: "525", decoding: "async" }) }) : null,
         p.tag ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "joud-tag", children: p.tag }) : null,
+        p.badge ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "joud-new", children: p.badge }) : null,
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-gname", children: p.name }),
         p.note ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-gnote", children: p.note.map((t, n22) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { dir: "auto", children: t }, n22)) }) : null,
         p.options ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", { className: "joud-opt", children: [
@@ -16417,7 +16490,7 @@ Error generating stack: ` + i.message + `
       else n[key] = Math.min(q, 99);
       return n;
     });
-    const all = [...ACC_PRODUCTS, ...HIJAB_PRODUCTS];
+    const all = [...ACC_PRODUCTS, ...HIJAB_PRODUCTS, ...BAG_PRODUCTS];
     const lines = all.filter((p) => (cart[pkey(p)] || 0) > 0).map((p) => {
       const chosen = opts[pkey(p)] || "";
       const choice = p.options ? { label: p.options.label, value: chosen } : p.letter ? { label: "\u0627\u0644\u062D\u0631\u0641", value: chosen } : void 0;
@@ -16596,9 +16669,10 @@ Error generating stack: ` + i.message + `
       ),
       /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("nav", { className: "joud-chips", children: [
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: tab === "acc" ? "on" : "", onClick: () => setTab("acc"), children: "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A" }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: tab === "hijab" ? "on" : "", onClick: () => setTab("hijab"), children: "\u0637\u0631\u062D" })
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: tab === "hijab" ? "on" : "", onClick: () => setTab("hijab"), children: "\u0637\u0631\u062D" }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: tab === "bags" ? "on" : "", onClick: () => setTab("bags"), children: "\u0634\u0646\u0637" })
       ] }),
-      tab === "acc" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: ACC_PRODUCTS, cart, setQty, opts, setOpt }) }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0637\u0631\u062D", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: HIJAB_PRODUCTS, cart, setQty, opts, setOpt }) }),
+      tab === "acc" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: ACC_PRODUCTS, cart, setQty, opts, setOpt }) }) : tab === "hijab" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0637\u0631\u062D", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: HIJAB_PRODUCTS, cart, setQty, opts, setOpt }) }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0634\u0646\u0637", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: BAG_PRODUCTS, cart, setQty, opts, setOpt }) }),
       /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Callout, { title: "\u0628\u064A\u062A\u0645 \u0627\u0633\u062A\u0636\u0627\u0641\u0647 \u0627\u0646\u0648\u0627\u0639 \u062C\u062F\u064A\u062F\u0647 \u064A\u0648\u0645\u064A\u0627", tone: "note", children: [
         "\u0648\u064A\u0645\u0643\u0646 \u0627\u0644\u0627\u0633\u062A\u0641\u0633\u0627\u0631 ",
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://wa.me/201030433284", target: "_blank", rel: "noopener noreferrer", style: { textDecoration: "underline" }, children: "\u0648\u0627\u062A\u0633\u0627\u0628" }),
