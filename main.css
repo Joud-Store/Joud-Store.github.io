@@ -1564,21 +1564,15 @@ body {
 .joud-subs {
   display: flex;
   gap: 8px;
+  flex-wrap: wrap;
   margin: 10px 0 6px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  -webkit-overflow-scrolling: touch;
-  padding-bottom: 2px;
-}
-.joud-subs::-webkit-scrollbar {
-  display: none;
 }
 .joud-subs button {
   flex: 0 0 auto;
   font: inherit;
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: 700;
-  padding: 9px 16px;
+  padding: 8px 13px;
   border-radius: 999px;
   border: 1.5px solid #161616;
   background: transparent;
