@@ -16646,7 +16646,8 @@ Error generating stack: ` + i.message + `
     { k: "ear", label: "\u062D\u0644\u0642\u0627\u0646" },
     { k: "ring", label: "\u062E\u0648\u0627\u062A\u0645" },
     { k: "combo", label: "\u0643\u0648\u0645\u0628\u0648" },
-    { k: "other", label: "\u0645\u062A\u0646\u0648\u0639" }
+    { k: "watch", label: "\u0633\u0627\u0639\u0627\u062A" },
+    { k: "org", label: "\u0645\u0646\u0638\u0645\u0627\u062A" }
   ];
   var ACC_CAT_FIX = {
     "\u0627\u0646\u062A \u0639\u0645\u0631\u064A": "chain",
@@ -16662,12 +16663,14 @@ Error generating stack: ` + i.message + `
     const fixed = ACC_CAT_FIX[name];
     if (fixed) return fixed;
     const l = name.toLowerCase();
-    if (name.includes("\u0643\u0648\u0645\u0628\u0648") || name.includes("\u0643\u0645\u0628\u0648") || l.includes("combo") || l.includes("compo")) return "combo";
+    if (name.includes("\u0643\u0648\u0645\u0628\u0648") || name.includes("\u0643\u0645\u0628\u0648") || name.includes("\u0637\u0642\u0645") || l.includes("combo") || l.includes("compo")) return "combo";
+    if (/ساعه|ساعة/.test(name)) return "watch";
+    if (/منظم|تنظيم/.test(name)) return "org";
     if (name.includes("\u062D\u0644\u0642") || l.includes("earring") || l.includes("earnings")) return "ear";
     if (/خاتم|خواتم|توينز/.test(name) || /\bring\b/.test(l)) return "ring";
     if (/انسيال|اسوره|أسورة|اساور|أساور|هاند تشين|تشين|تنس|بريسليت/.test(name) || l.includes("bracelet")) return "brace";
     if (/نيكلس|نيكلاس|سلسله|سلسلة|سلاسل|كوليه|دروب|تشوكر|لولي|حروف/.test(name) || l.includes("necklace") || l.includes("drop")) return "chain";
-    return "other";
+    return null;
   }
   function App() {
     const [tab, setTab] = import_react.default.useState("acc");
