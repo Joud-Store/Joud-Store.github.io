@@ -16646,16 +16646,28 @@ Error generating stack: ` + i.message + `
     { k: "brace", label: "\u0627\u0646\u0633\u064A\u0627\u0644\u0627\u062A \u0648\u0623\u0633\u0627\u0648\u0631" },
     { k: "ear", label: "\u062D\u0644\u0642\u0627\u0646" },
     { k: "ring", label: "\u062E\u0648\u0627\u062A\u0645" },
-    { k: "combo", label: "\u0643\u0648\u0645\u0628\u0648" }
+    { k: "combo", label: "\u0643\u0648\u0645\u0628\u0648" },
+    { k: "other", label: "\u062A\u0627\u0646\u064A" }
   ];
+  var ACC_CAT_FIX = {
+    "\u0627\u0646\u062A \u0639\u0645\u0631\u064A": "chain",
+    "Gold plated": "brace",
+    "\u0643\u0627\u0631\u062A\u064A\u0631 \u0627\u0644\u0634\u0643\u0644 \u0627\u0644\u062C\u062F\u064A\u062F": "brace",
+    "\u0633\u062A\u0627\u0644\u0633": "brace",
+    "\u0628\u062C\u0639\u0629 \u062C\u062F\u064A\u062F\u0629 \u062C\u0648\u0644\u062F": "chain",
+    "\u0627\u0644\u062A\u0631\u0646\u062F\u0627\u062A": "chain",
+    "\u0628\u0648\u0643\u064A\u0647 \u0648\u0631\u062F \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F": "chain"
+  };
   function accCat(name) {
+    const fixed = ACC_CAT_FIX[name];
+    if (fixed) return fixed;
     const l = name.toLowerCase();
     if (name.includes("\u0643\u0648\u0645\u0628\u0648") || name.includes("\u0643\u0645\u0628\u0648") || l.includes("combo") || l.includes("compo")) return "combo";
     if (name.includes("\u062D\u0644\u0642") || l.includes("earring") || l.includes("earnings")) return "ear";
     if (/خاتم|خواتم|توينز/.test(name) || /\bring\b/.test(l)) return "ring";
     if (/انسيال|اسوره|أسورة|اساور|أساور|هاند تشين|تشين|تنس|بريسليت/.test(name) || l.includes("bracelet")) return "brace";
     if (/نيكلس|نيكلاس|سلسله|سلسلة|سلاسل|كوليه|دروب|تشوكر|لولي|حروف/.test(name) || l.includes("necklace") || l.includes("drop")) return "chain";
-    return null;
+    return "other";
   }
   function App() {
     const [tab, setTab] = import_react.default.useState("acc");
