@@ -15492,10 +15492,10 @@ Error generating stack: ` + i.message + `
   var n13_3_default = "./assets/LDKVN5AC.jpg";
 
   // src/photos/n14-1.jpg
-  var n14_1_default = "./assets/GBP4AKKP.jpg";
+  var n14_1_default = "./assets/PFC7LDV6.jpg";
 
   // src/photos/t/n14-1.jpg
-  var n14_1_default2 = "./assets/VIYYBALE.jpg";
+  var n14_1_default2 = "./assets/VP6KAGKA.jpg";
 
   // src/photos/n15-1.jpg
   var n15_1_default = "./assets/BQ56OOM5.jpg";
@@ -15519,10 +15519,10 @@ Error generating stack: ` + i.message + `
   var n17_1_default2 = "./assets/VSOO6BXD.jpg";
 
   // src/photos/n18-1.jpg
-  var n18_1_default = "./assets/PFC7LDV6.jpg";
+  var n18_1_default = "./assets/GBP4AKKP.jpg";
 
   // src/photos/t/n18-1.jpg
-  var n18_1_default2 = "./assets/VP6KAGKA.jpg";
+  var n18_1_default2 = "./assets/VIYYBALE.jpg";
 
   // src/photos/n19-1.jpg
   var n19_1_default = "./assets/BN6MVRRZ.jpg";
@@ -16641,7 +16641,6 @@ Error generating stack: ` + i.message + `
     return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-grid", children: nodes });
   }
   var ACC_SECTIONS = [
-    { k: "all", label: "\u0643\u0644 \u0627\u0644\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A" },
     { k: "chain", label: "\u0633\u0644\u0627\u0633\u0644" },
     { k: "brace", label: "\u0627\u0646\u0633\u064A\u0627\u0644\u0627\u062A \u0648\u0623\u0633\u0627\u0648\u0631" },
     { k: "ear", label: "\u062D\u0644\u0642\u0627\u0646" },
@@ -16656,7 +16655,8 @@ Error generating stack: ` + i.message + `
     "\u0633\u062A\u0627\u0644\u0633": "brace",
     "\u0628\u062C\u0639\u0629 \u062C\u062F\u064A\u062F\u0629 \u062C\u0648\u0644\u062F": "chain",
     "\u0627\u0644\u062A\u0631\u0646\u062F\u0627\u062A": "chain",
-    "\u0628\u0648\u0643\u064A\u0647 \u0648\u0631\u062F \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F": "chain"
+    "\u0628\u0648\u0643\u064A\u0647 \u0648\u0631\u062F \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F": "chain",
+    "\u0637\u0642\u0645 \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F\u060C \u062E\u0627\u062A\u0645 \u0641\u0631\u064A \u0633\u0627\u064A\u0632": "combo"
   };
   function accCat(name) {
     const fixed = ACC_CAT_FIX[name];
@@ -16671,7 +16671,7 @@ Error generating stack: ` + i.message + `
   }
   function App() {
     const [tab, setTab] = import_react.default.useState("acc");
-    const [sec, setSec] = import_react.default.useState("all");
+    const [sec, setSec] = import_react.default.useState(null);
     const [cart, setCart] = import_react.default.useState({});
     const [opts, setOpts] = import_react.default.useState({});
     const setOpt = (key, v) => setOpts((o) => ({ ...o, [key]: v }));
@@ -16863,8 +16863,8 @@ Error generating stack: ` + i.message + `
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: tab === "hijab" ? "on" : "", onClick: () => setTab("hijab"), children: "\u0637\u0631\u062D" }),
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: tab === "bags" ? "on" : "", onClick: () => setTab("bags"), children: "\u0634\u0646\u0637" })
       ] }),
-      tab === "acc" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("nav", { className: "joud-subs", "aria-label": "\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A", children: ACC_SECTIONS.map((x) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: sec === x.k ? "on" : "", onClick: () => setSec(x.k), children: x.label }, x.k)) }) : null,
-      tab === "acc" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: sec === "all" ? ACC_PRODUCTS : ACC_PRODUCTS.filter((p) => accCat(p.name) === sec), cart, setQty, opts, setOpt }) }) : tab === "hijab" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0637\u0631\u062D", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: HIJAB_PRODUCTS, cart, setQty, opts, setOpt }) }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0634\u0646\u0637", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: BAG_PRODUCTS, cart, setQty, opts, setOpt }) }),
+      tab === "acc" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("nav", { className: "joud-subs", "aria-label": "\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A", children: ACC_SECTIONS.map((x) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: sec === x.k ? "on" : "", onClick: () => setSec(sec === x.k ? null : x.k), children: x.label }, x.k)) }) : null,
+      tab === "acc" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: sec === null ? ACC_PRODUCTS : ACC_PRODUCTS.filter((p) => accCat(p.name) === sec), cart, setQty, opts, setOpt }) }) : tab === "hijab" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0637\u0631\u062D", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: HIJAB_PRODUCTS, cart, setQty, opts, setOpt }) }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0634\u0646\u0637", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: BAG_PRODUCTS, cart, setQty, opts, setOpt }) }),
       /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Callout, { title: "\u0628\u064A\u062A\u0645 \u0627\u0633\u062A\u0636\u0627\u0641\u0647 \u0627\u0646\u0648\u0627\u0639 \u062C\u062F\u064A\u062F\u0647 \u064A\u0648\u0645\u064A\u0627", tone: "note", children: [
         "\u0648\u064A\u0645\u0643\u0646 \u0627\u0644\u0627\u0633\u062A\u0641\u0633\u0627\u0631 ",
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://wa.me/201030433284", target: "_blank", rel: "noopener noreferrer", style: { textDecoration: "underline" }, children: "\u0648\u0627\u062A\u0633\u0627\u0628" }),

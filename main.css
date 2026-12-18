@@ -1574,15 +1574,16 @@ body {
   font-weight: 700;
   padding: 8px 13px;
   border-radius: 999px;
-  border: 1.5px solid #161616;
+  border: 1.5px solid #eceae5;
   background: transparent;
-  color: #161616;
+  color: #f4f2ee;
   white-space: nowrap;
   cursor: pointer;
 }
 .joud-subs button.on {
-  background: #161616;
-  color: #eceae5;
+  background: #eceae5;
+  color: #161616;
+  border-color: #eceae5;
 }
 
 html, body, #root { position: static !important; height: auto !important; min-height: 100% !important; overflow: visible !important; }
