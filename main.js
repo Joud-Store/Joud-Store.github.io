@@ -16646,7 +16646,7 @@ Error generating stack: ` + i.message + `
     { k: "ear", label: "\u062D\u0644\u0642\u0627\u0646" },
     { k: "ring", label: "\u062E\u0648\u0627\u062A\u0645" },
     { k: "combo", label: "\u0643\u0648\u0645\u0628\u0648" },
-    { k: "other", label: "\u062A\u0627\u0646\u064A" }
+    { k: "other", label: "\u0645\u062A\u0646\u0648\u0639" }
   ];
   var ACC_CAT_FIX = {
     "\u0627\u0646\u062A \u0639\u0645\u0631\u064A": "chain",
