@@ -16118,6 +16118,63 @@ Error generating stack: ` + i.message + `
   // src/photos/t/bag-10.jpg
   var bag_10_default2 = "./assets/N5GWYADW.jpg";
 
+  // src/photos/ring1.jpg
+  var ring1_default = "./assets/VEG5DXLC.jpg";
+
+  // src/photos/t/ring1.jpg
+  var ring1_default2 = "./assets/3SLMVIVH.jpg";
+
+  // src/photos/ring2.jpg
+  var ring2_default = "./assets/LPUUGAVU.jpg";
+
+  // src/photos/hamas1.jpg
+  var hamas1_default = "./assets/P4YM5WZS.jpg";
+
+  // src/photos/t/hamas1.jpg
+  var hamas1_default2 = "./assets/QCDVXZMM.jpg";
+
+  // src/photos/hamas2.jpg
+  var hamas2_default = "./assets/LY74YF6X.jpg";
+
+  // src/photos/compo.jpg
+  var compo_default = "./assets/VXYDSUWZ.jpg";
+
+  // src/photos/t/compo.jpg
+  var compo_default2 = "./assets/SRXGHE5B.jpg";
+
+  // src/photos/anti.jpg
+  var anti_default = "./assets/VOPP6VGI.jpg";
+
+  // src/photos/t/anti.jpg
+  var anti_default2 = "./assets/74C7O45W.jpg";
+
+  // src/photos/laz.jpg
+  var laz_default = "./assets/CV5LQITA.jpg";
+
+  // src/photos/t/laz.jpg
+  var laz_default2 = "./assets/2IMIZX5F.jpg";
+
+  // src/photos/bouy.jpg
+  var bouy_default = "./assets/UYTEEHS7.jpg";
+
+  // src/photos/t/bouy.jpg
+  var bouy_default2 = "./assets/BWSLTCVN.jpg";
+
+  // src/photos/always.jpg
+  var always_default = "./assets/J3SLW2CV.jpg";
+
+  // src/photos/t/always.jpg
+  var always_default2 = "./assets/T6OFLLCQ.jpg";
+
+  // src/photos/tenn1.jpg
+  var tenn1_default = "./assets/I2V6PFL7.jpg";
+
+  // src/photos/t/tenn1.jpg
+  var tenn1_default2 = "./assets/4YWMURIT.jpg";
+
+  // src/photos/tenn2.jpg
+  var tenn2_default = "./assets/A4UJ3HLJ.jpg";
+
   // src/App.tsx
   var import_jsx_runtime = __toESM(require_jsx_runtime());
   var ORDER_URL = "https://wa.me/201030433284?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%21%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AC%D9%88%D8%AF%3A%0A%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%3A%0A%D8%A7%D9%84%D8%A7%D8%B3%D9%85%3A%0A%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86%3A%0A%D8%B1%D9%82%D9%85%20%D8%A7%D9%84%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84%3A%0A%D8%B1%D9%82%D9%85%20%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84%20%D8%AA%D8%A7%D9%86%D9%8A%3A";
@@ -16169,6 +16226,14 @@ Error generating stack: ` + i.message + `
     "\u062F\u0648\u0633\u064A \u0627\u0628\u0639\u062A\u064A \u0627\u0644\u0637\u0644\u0628\u060C \u0647\u062A\u0641\u062A\u062D \u0631\u0633\u0627\u0644\u0629 \u0648\u0627\u062A\u0633\u0627\u0628 \u0641\u064A\u0647\u0627 \u0627\u0644\u0637\u0644\u0628 \u0648\u0627\u0644\u0634\u062D\u0646 \u0648\u0627\u0644\u0625\u062C\u0645\u0627\u0644\u064A \u0648\u0637\u0631\u064A\u0642\u0629 \u0627\u0644\u062F\u0641\u0639\u060C \u0648\u0643\u0645\u0644\u064A \u0627\u0633\u0645\u0643 \u0648\u0639\u0646\u0648\u0627\u0646\u0643 \u0648\u0631\u0642\u0645\u064A\u0646 \u0645\u0648\u0628\u0627\u064A\u0644."
   ];
   var ACC_PRODUCTS = [
+    { id: "p1", name: "\u062E\u0648\u0627\u062A\u0645 4 \u0642\u0637\u0639 \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F", badge: "\u0646\u064A\u0648", price: "220 \u062C\u0646\u064A\u0647", cur: "220 \u062C\u0646\u064A\u0647", img: ring1_default2, photos: [{ src: ring1_default, alt: "\u062E\u0648\u0627\u062A\u0645 4 \u0642\u0637\u0639 \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 2" }, { src: ring2_default, alt: "\u062E\u0648\u0627\u062A\u0645 4 \u0642\u0637\u0639 \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F\u060C \u0635\u0648\u0631\u0629 2 \u0645\u0646 2" }], note: ["\u0627\u0644\u0645\u0642\u0627\u0633: 6"] },
+    { id: "p2", name: "\u0627\u0646\u0633\u064A\u0627\u0644 \u062D\u0645\u0635\u0627\u062A \u0634\u062F\u0627\u062F", badge: "\u0646\u064A\u0648", price: "150 \u062C\u0646\u064A\u0647", cur: "150 \u062C\u0646\u064A\u0647", img: hamas1_default2, photos: [{ src: hamas1_default, alt: "\u0627\u0646\u0633\u064A\u0627\u0644 \u062D\u0645\u0635\u0627\u062A \u0634\u062F\u0627\u062F\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 2" }, { src: hamas2_default, alt: "\u0627\u0646\u0633\u064A\u0627\u0644 \u062D\u0645\u0635\u0627\u062A \u0634\u062F\u0627\u062F\u060C \u0635\u0648\u0631\u0629 2 \u0645\u0646 2" }] },
+    { id: "p3", name: "New compo", badge: "\u0646\u064A\u0648", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: compo_default2, photos: [{ src: compo_default, alt: "New compo\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Material: Gold plated"] },
+    { id: "p4", name: "\u0633\u0644\u0633\u0644\u0647 \u0627\u0646\u062A\u064A \u0627\u0644\u0646\u0627\u0633 \u0627\u0644\u062A\u0631\u064A\u0646\u062F", badge: "\u0646\u064A\u0648", price: "150 \u062C\u0646\u064A\u0647", cur: "150 \u062C\u0646\u064A\u0647", img: anti_default2, photos: [{ src: anti_default, alt: "\u0633\u0644\u0633\u0644\u0647 \u0627\u0646\u062A\u064A \u0627\u0644\u0646\u0627\u0633 \u0627\u0644\u062A\u0631\u064A\u0646\u062F\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }] },
+    { id: "p5", name: "\u0646\u064A\u0643\u0644\u0633 \u062D\u0645\u0635\u0627\u062A \u0644\u0627\u0632\u0648\u0631\u062F\u064A", badge: "\u0646\u064A\u0648", price: "200 \u062C\u0646\u064A\u0647", cur: "200 \u062C\u0646\u064A\u0647", img: laz_default2, photos: [{ src: laz_default, alt: "\u0646\u064A\u0643\u0644\u0633 \u062D\u0645\u0635\u0627\u062A \u0644\u0627\u0632\u0648\u0631\u062F\u064A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Material: Gold plated"] },
+    { id: "p6", name: "\u0643\u0648\u0644\u064A\u0647 \u0628\u0642\u0641\u0644 \u0639\u0648\u0627\u0645\u0647", badge: "\u0646\u064A\u0648", price: "180 \u062C\u0646\u064A\u0647", cur: "180 \u062C\u0646\u064A\u0647", img: bouy_default2, photos: [{ src: bouy_default, alt: "\u0643\u0648\u0644\u064A\u0647 \u0628\u0642\u0641\u0644 \u0639\u0648\u0627\u0645\u0647\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }] },
+    { id: "p7", name: "\u0633\u0644\u0633\u0644\u0629 \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F (Always)", badge: "\u0646\u064A\u0648", price: "200 \u062C\u0646\u064A\u0647", cur: "200 \u062C\u0646\u064A\u0647", img: always_default2, photos: [{ src: always_default, alt: "\u0633\u0644\u0633\u0644\u0629 Always\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], options: { label: "\u0627\u0644\u0646\u0648\u0639", values: ["\u062C\u0648\u0644\u062F", "\u0633\u064A\u0644\u0641\u0631"], noun: "\u0627\u0644\u0646\u0648\u0639" } },
+    { id: "p8", name: "\u0627\u0646\u0633\u064A\u0627\u0644\u0627\u062A \u062A\u0646\u0633 \u0644\u0627\u0632\u0648\u0631\u062F\u064A", badge: "\u0646\u064A\u0648", price: "150 \u062C\u0646\u064A\u0647", cur: "150 \u062C\u0646\u064A\u0647", img: tenn1_default2, photos: [{ src: tenn1_default, alt: "\u0627\u0646\u0633\u064A\u0627\u0644\u0627\u062A \u062A\u0646\u0633 \u0644\u0627\u0632\u0648\u0631\u062F\u064A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 2" }, { src: tenn2_default, alt: "\u0627\u0646\u0633\u064A\u0627\u0644\u0627\u062A \u062A\u0646\u0633 \u0644\u0627\u0632\u0648\u0631\u062F\u064A\u060C \u0627\u0644\u0635\u0648\u0631\u0629 \u0627\u0644\u0645\u0631\u0642\u0645\u0629 1-8" }], options: { label: "\u0627\u0644\u0631\u0642\u0645", values: ["1", "2", "3", "4", "5", "6", "7", "8"], noun: "\u0627\u0644\u0631\u0642\u0645" } },
     { id: "n36", name: "\u062E\u0627\u062A\u0645 \u0628\u0644\u0627\u062A\u064A\u0646\u064A\u0648\u0645", price: "160 \u062C\u0646\u064A\u0647", cur: "160 \u062C\u0646\u064A\u0647", img: n36_1_default2, photos: [{ src: n36_1_default, alt: "\u062E\u0627\u062A\u0645 \u0628\u0644\u0627\u062A\u064A\u0646\u064A\u0648\u0645\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 2" }, { src: n36_2_default, alt: "\u062E\u0627\u062A\u0645 \u0628\u0644\u0627\u062A\u064A\u0646\u064A\u0648\u0645\u060C \u0635\u0648\u0631\u0629 2 \u0645\u0646 2" }], options: { label: "\u0627\u0644\u0645\u0642\u0627\u0633", values: ["6", "7", "8", "9"], noun: "\u0627\u0644\u0645\u0642\u0627\u0633" } },
     { id: "n37", name: "\u062E\u0627\u062A\u0645 \u0634\u064A \u0627\u0646 \u0627\u0644\u062A\u0631\u0646\u062F", price: "150 \u062C\u0646\u064A\u0647", cur: "150 \u062C\u0646\u064A\u0647", img: n37_1_default2, photos: [{ src: n37_1_default, alt: "\u062E\u0627\u062A\u0645 \u0634\u064A \u0627\u0646 \u0627\u0644\u062A\u0631\u0646\u062F\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 3" }, { src: n37_2_default, alt: "\u062E\u0627\u062A\u0645 \u0634\u064A \u0627\u0646 \u0627\u0644\u062A\u0631\u0646\u062F\u060C \u0635\u0648\u0631\u0629 2 \u0645\u0646 3" }, { src: n37_3_default, alt: "\u062E\u0627\u062A\u0645 \u0634\u064A \u0627\u0646 \u0627\u0644\u062A\u0631\u0646\u062F\u060C \u0635\u0648\u0631\u0629 3 \u0645\u0646 3" }] },
     { id: "n35", name: "\u0627\u0644\u062A\u0631\u0646\u062F\u0627\u062A", price: "\u0645\u0646 180 \u062C\u0646\u064A\u0647", cur: "180 \u062C\u0646\u064A\u0647", img: n35_1_default2, photos: [{ src: n35_1_default, alt: "\u0627\u0644\u062A\u0631\u0646\u062F\u0627\u062A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 2" }, { src: n35_2_default, alt: "\u0627\u0644\u062A\u0631\u0646\u062F\u0627\u062A\u060C \u0635\u0648\u0631\u0629 2 \u0645\u0646 2" }], options: { label: "\u0627\u0644\u0646\u0648\u0639", values: ["\u0627\u0644\u062D\u0631\u0641", "\u0627\u0644\u0641\u0635\u0648\u0635", "\u0627\u0644\u0644\u0627\u0632\u0648\u0631\u062F\u064A"], prices: ["180 \u062C\u0646\u064A\u0647", "250 \u062C\u0646\u064A\u0647", "250 \u062C\u0646\u064A\u0647"], noun: "\u0627\u0644\u0627\u0633\u0645" } },
