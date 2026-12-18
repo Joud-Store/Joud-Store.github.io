@@ -16373,7 +16373,6 @@ Error generating stack: ` + i.message + `
       nodes.push(/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "joud-gcard", children: [
         p.img ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "joud-gimgbtn", onClick: () => setOpen(open === k ? null : k), "aria-label": p.name, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { className: "joud-gimg", src: p.img, alt: p.name, width: "420", height: "525", decoding: "async" }) }) : null,
         p.tag ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "joud-tag", children: p.tag }) : null,
-        p.id && /^(n|h)[0-9]+$/.test(p.id) ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "joud-new", children: "new" }) : null,
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-gname", children: p.name }),
         p.note ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-gnote", children: p.note.map((t, n22) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { dir: "auto", children: t }, n22)) }) : null,
         p.options ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", { className: "joud-opt", children: [
