@@ -1561,6 +1561,35 @@ body {
   max-width: 420px;
   justify-self: center;
 }
+.joud-subs {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 2px;
+}
+.joud-subs::-webkit-scrollbar {
+  display: none;
+}
+.joud-subs button {
+  flex: 0 0 auto;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1.5px solid #161616;
+  background: transparent;
+  color: #161616;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.joud-subs button.on {
+  background: #161616;
+  color: #eceae5;
+}
 
 html, body, #root { position: static !important; height: auto !important; min-height: 100% !important; overflow: visible !important; }
 .joud-bar { position: fixed !important; bottom: 12px !important; top: auto !important; }

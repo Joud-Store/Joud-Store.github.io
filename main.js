@@ -16640,8 +16640,26 @@ Error generating stack: ` + i.message + `
     });
     return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-grid", children: nodes });
   }
+  var ACC_SECTIONS = [
+    { k: "all", label: "\u0643\u0644 \u0627\u0644\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A" },
+    { k: "chain", label: "\u0633\u0644\u0627\u0633\u0644" },
+    { k: "brace", label: "\u0627\u0646\u0633\u064A\u0627\u0644\u0627\u062A \u0648\u0623\u0633\u0627\u0648\u0631" },
+    { k: "ear", label: "\u062D\u0644\u0642\u0627\u0646" },
+    { k: "ring", label: "\u062E\u0648\u0627\u062A\u0645" },
+    { k: "combo", label: "\u0643\u0648\u0645\u0628\u0648" }
+  ];
+  function accCat(name) {
+    const l = name.toLowerCase();
+    if (name.includes("\u0643\u0648\u0645\u0628\u0648") || name.includes("\u0643\u0645\u0628\u0648") || l.includes("combo") || l.includes("compo")) return "combo";
+    if (name.includes("\u062D\u0644\u0642") || l.includes("earring") || l.includes("earnings")) return "ear";
+    if (/خاتم|خواتم|توينز/.test(name) || /\bring\b/.test(l)) return "ring";
+    if (/انسيال|اسوره|أسورة|اساور|أساور|هاند تشين|تشين|تنس|بريسليت/.test(name) || l.includes("bracelet")) return "brace";
+    if (/نيكلس|نيكلاس|سلسله|سلسلة|سلاسل|كوليه|دروب|تشوكر|لولي|حروف/.test(name) || l.includes("necklace") || l.includes("drop")) return "chain";
+    return null;
+  }
   function App() {
     const [tab, setTab] = import_react.default.useState("acc");
+    const [sec, setSec] = import_react.default.useState("all");
     const [cart, setCart] = import_react.default.useState({});
     const [opts, setOpts] = import_react.default.useState({});
     const setOpt = (key, v) => setOpts((o) => ({ ...o, [key]: v }));
@@ -16833,7 +16851,8 @@ Error generating stack: ` + i.message + `
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: tab === "hijab" ? "on" : "", onClick: () => setTab("hijab"), children: "\u0637\u0631\u062D" }),
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: tab === "bags" ? "on" : "", onClick: () => setTab("bags"), children: "\u0634\u0646\u0637" })
       ] }),
-      tab === "acc" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: ACC_PRODUCTS, cart, setQty, opts, setOpt }) }) : tab === "hijab" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0637\u0631\u062D", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: HIJAB_PRODUCTS, cart, setQty, opts, setOpt }) }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0634\u0646\u0637", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: BAG_PRODUCTS, cart, setQty, opts, setOpt }) }),
+      tab === "acc" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("nav", { className: "joud-subs", "aria-label": "\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A", children: ACC_SECTIONS.map((x) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: sec === x.k ? "on" : "", onClick: () => setSec(x.k), children: x.label }, x.k)) }) : null,
+      tab === "acc" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: sec === "all" ? ACC_PRODUCTS : ACC_PRODUCTS.filter((p) => accCat(p.name) === sec), cart, setQty, opts, setOpt }) }) : tab === "hijab" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0637\u0631\u062D", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: HIJAB_PRODUCTS, cart, setQty, opts, setOpt }) }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0634\u0646\u0637", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: BAG_PRODUCTS, cart, setQty, opts, setOpt }) }),
       /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Callout, { title: "\u0628\u064A\u062A\u0645 \u0627\u0633\u062A\u0636\u0627\u0641\u0647 \u0627\u0646\u0648\u0627\u0639 \u062C\u062F\u064A\u062F\u0647 \u064A\u0648\u0645\u064A\u0627", tone: "note", children: [
         "\u0648\u064A\u0645\u0643\u0646 \u0627\u0644\u0627\u0633\u062A\u0641\u0633\u0627\u0631 ",
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://wa.me/201030433284", target: "_blank", rel: "noopener noreferrer", style: { textDecoration: "underline" }, children: "\u0648\u0627\u062A\u0633\u0627\u0628" }),
