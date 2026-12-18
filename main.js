@@ -16175,6 +16175,24 @@ Error generating stack: ` + i.message + `
   // src/photos/tenn2.jpg
   var tenn2_default = "./assets/A4UJ3HLJ.jpg";
 
+  // src/photos/chain1.jpg
+  var chain1_default = "./assets/AFWEELV4.jpg";
+
+  // src/photos/t/chain1.jpg
+  var chain1_default2 = "./assets/UDKL4VGR.jpg";
+
+  // src/photos/chain2.jpg
+  var chain2_default = "./assets/OP42IB7N.jpg";
+
+  // src/photos/t/chain2.jpg
+  var chain2_default2 = "./assets/TX7QJ3DS.jpg";
+
+  // src/photos/chain3.jpg
+  var chain3_default = "./assets/NYDFVNMZ.jpg";
+
+  // src/photos/t/chain3.jpg
+  var chain3_default2 = "./assets/QI3PZX5Z.jpg";
+
   // src/App.tsx
   var import_jsx_runtime = __toESM(require_jsx_runtime());
   var ORDER_URL = "https://wa.me/201030433284?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%21%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AC%D9%88%D8%AF%3A%0A%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%3A%0A%D8%A7%D9%84%D8%A7%D8%B3%D9%85%3A%0A%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86%3A%0A%D8%B1%D9%82%D9%85%20%D8%A7%D9%84%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84%3A%0A%D8%B1%D9%82%D9%85%20%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84%20%D8%AA%D8%A7%D9%86%D9%8A%3A";
@@ -16226,6 +16244,7 @@ Error generating stack: ` + i.message + `
     "\u062F\u0648\u0633\u064A \u0627\u0628\u0639\u062A\u064A \u0627\u0644\u0637\u0644\u0628\u060C \u0647\u062A\u0641\u062A\u062D \u0631\u0633\u0627\u0644\u0629 \u0648\u0627\u062A\u0633\u0627\u0628 \u0641\u064A\u0647\u0627 \u0627\u0644\u0637\u0644\u0628 \u0648\u0627\u0644\u0634\u062D\u0646 \u0648\u0627\u0644\u0625\u062C\u0645\u0627\u0644\u064A \u0648\u0637\u0631\u064A\u0642\u0629 \u0627\u0644\u062F\u0641\u0639\u060C \u0648\u0643\u0645\u0644\u064A \u0627\u0633\u0645\u0643 \u0648\u0639\u0646\u0648\u0627\u0646\u0643 \u0648\u0631\u0642\u0645\u064A\u0646 \u0645\u0648\u0628\u0627\u064A\u0644."
   ];
   var ACC_PRODUCTS = [
+    { id: "p9", name: "\u062E\u0627\u062A\u0645 \u0628\u0633\u0644\u0633\u0644\u0629", badge: "\u0646\u064A\u0648", price: "150 \u062C\u0646\u064A\u0647", cur: "150 \u062C\u0646\u064A\u0647", img: chain1_default2, photos: [{ src: chain1_default, alt: "\u062E\u0627\u062A\u0645 \u0628\u0633\u0644\u0633\u0644\u0629\u060C \u062B\u0639\u0628\u0627\u0646" }, { src: chain2_default, alt: "\u062E\u0627\u062A\u0645 \u0628\u0633\u0644\u0633\u0644\u0629\u060C \u0646\u062C\u0645\u0629" }, { src: chain3_default, alt: "\u062E\u0627\u062A\u0645 \u0628\u0633\u0644\u0633\u0644\u0629\u060C \u0641\u0631\u0627\u0634\u0629" }], note: ["Material: Gold plated"], options: { label: "\u0627\u0644\u0634\u0643\u0644", values: ["\u062B\u0639\u0628\u0627\u0646", "\u0646\u062C\u0645\u0629", "\u0641\u0631\u0627\u0634\u0629"], noun: "\u0627\u0644\u0634\u0643\u0644" }, byValue: { "\u062B\u0639\u0628\u0627\u0646": { src: chain1_default, thumb: chain1_default2, alt: "\u062E\u0627\u062A\u0645 \u0628\u0633\u0644\u0633\u0644\u0629\u060C \u062B\u0639\u0628\u0627\u0646" }, "\u0646\u062C\u0645\u0629": { src: chain2_default, thumb: chain2_default2, alt: "\u062E\u0627\u062A\u0645 \u0628\u0633\u0644\u0633\u0644\u0629\u060C \u0646\u062C\u0645\u0629" }, "\u0641\u0631\u0627\u0634\u0629": { src: chain3_default, thumb: chain3_default2, alt: "\u062E\u0627\u062A\u0645 \u0628\u0633\u0644\u0633\u0644\u0629\u060C \u0641\u0631\u0627\u0634\u0629" } } },
     { id: "p1", name: "\u062E\u0648\u0627\u062A\u0645 4 \u0642\u0637\u0639 \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F", badge: "\u0646\u064A\u0648", price: "220 \u062C\u0646\u064A\u0647", cur: "220 \u062C\u0646\u064A\u0647", img: ring1_default2, photos: [{ src: ring1_default, alt: "\u062E\u0648\u0627\u062A\u0645 4 \u0642\u0637\u0639 \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 2" }, { src: ring2_default, alt: "\u062E\u0648\u0627\u062A\u0645 4 \u0642\u0637\u0639 \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F\u060C \u0635\u0648\u0631\u0629 2 \u0645\u0646 2" }], note: ["\u0627\u0644\u0645\u0642\u0627\u0633: 6"] },
     { id: "p2", name: "\u0627\u0646\u0633\u064A\u0627\u0644 \u062D\u0645\u0635\u0627\u062A \u0634\u062F\u0627\u062F", badge: "\u0646\u064A\u0648", price: "150 \u062C\u0646\u064A\u0647", cur: "150 \u062C\u0646\u064A\u0647", img: hamas1_default2, photos: [{ src: hamas1_default, alt: "\u0627\u0646\u0633\u064A\u0627\u0644 \u062D\u0645\u0635\u0627\u062A \u0634\u062F\u0627\u062F\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 2" }, { src: hamas2_default, alt: "\u0627\u0646\u0633\u064A\u0627\u0644 \u062D\u0645\u0635\u0627\u062A \u0634\u062F\u0627\u062F\u060C \u0635\u0648\u0631\u0629 2 \u0645\u0646 2" }] },
     { id: "p3", name: "New compo", badge: "\u0646\u064A\u0648", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: compo_default2, photos: [{ src: compo_default, alt: "New compo\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Material: Gold plated"] },
