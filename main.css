@@ -1555,6 +1555,12 @@ body {
 .joud-hint {
   color: rgba(27, 36, 48, .6) !important;
 }
+.joud-gcard.joud-solo {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 420px;
+  justify-self: center;
+}
 
 html, body, #root { position: static !important; height: auto !important; min-height: 100% !important; overflow: visible !important; }
 .joud-bar { position: fixed !important; bottom: 12px !important; top: auto !important; }

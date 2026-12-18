@@ -16470,7 +16470,7 @@ Error generating stack: ` + i.message + `
       const vp2 = p.byValue && chosen ? p.byValue[chosen] : null;
       const cardImg = vp2 ? vp2.thumb : p.img;
       const cardAlt = vp2 ? vp2.alt : p.name;
-      nodes.push(/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "joud-gcard", children: [
+      nodes.push(/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "joud-gcard" + (items.length === 1 ? " joud-solo" : ""), children: [
         cardImg ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "joud-gimgbtn", onClick: () => setOpen(open === k ? null : k), "aria-label": cardAlt, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { className: "joud-gimg", src: cardImg, alt: cardAlt, width: "420", height: "525", decoding: "async" }) }) : null,
         p.tag ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "joud-tag", children: p.tag }) : null,
         p.badge ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "joud-new", children: p.badge }) : null,
