@@ -16250,6 +16250,24 @@ Error generating stack: ` + a.message + `
   // src/photos/t/sbg-silver.jpg
   var sbg_silver_default2 = "./assets/AG32GHUF.jpg";
 
+  // src/photos/sl-fas.jpg
+  var sl_fas_default = "./assets/CCZ5ST2O.jpg";
+
+  // src/photos/t/sl-fas.jpg
+  var sl_fas_default2 = "./assets/BOFE7RJB.jpg";
+
+  // src/photos/sl-frf.jpg
+  var sl_frf_default = "./assets/K5FEWY3Z.jpg";
+
+  // src/photos/t/sl-frf.jpg
+  var sl_frf_default2 = "./assets/365RNMH7.jpg";
+
+  // src/photos/set-snb.jpg
+  var set_snb_default = "./assets/BNFX7VCZ.jpg";
+
+  // src/photos/t/set-snb.jpg
+  var set_snb_default2 = "./assets/3MIK7OLJ.jpg";
+
   // src/photos/chain2.jpg
   var chain2_default = "./assets/P3XGUHSJ.jpg";
 
@@ -16940,6 +16958,9 @@ Error generating stack: ` + a.message + `
     "\u062F\u0648\u0633\u064A \u0627\u0628\u0639\u062A\u064A \u0627\u0644\u0637\u0644\u0628\u060C \u0647\u062A\u0641\u062A\u062D \u0631\u0633\u0627\u0644\u0629 \u0648\u0627\u062A\u0633\u0627\u0628 \u0641\u064A\u0647\u0627 \u0627\u0644\u0637\u0644\u0628 \u0648\u0627\u0644\u0634\u062D\u0646 \u0648\u0627\u0644\u0625\u062C\u0645\u0627\u0644\u064A \u0648\u0637\u0631\u064A\u0642\u0629 \u0627\u0644\u062F\u0641\u0639\u060C \u0648\u0643\u0645\u0644\u064A \u0627\u0633\u0645\u0643 \u0648\u0639\u0646\u0648\u0627\u0646\u0643 \u0648\u0631\u0642\u0645\u064A\u0646 \u0645\u0648\u0628\u0627\u064A\u0644."
   ];
   var ACC_PRODUCTS = [
+    { id: "p16", name: "\u0633\u0644\u0633\u0644\u0647 \u0641\u0635 \u0644\u0627\u0632\u0648\u0631\u062F\u064A", badge: "NEW", price: "150 \u062C\u0646\u064A\u0647", cur: "150 \u062C\u0646\u064A\u0647", img: sl_fas_default2, photos: [{ src: sl_fas_default, alt: "\u0633\u0644\u0633\u0644\u0647 \u0641\u0635 \u0644\u0627\u0632\u0648\u0631\u062F\u064A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }] },
+    { id: "p17", name: "\u0633\u0644\u0633\u0644\u0647 \u0641\u0631\u0641\u0634\u0647", badge: "NEW", price: "120 \u062C\u0646\u064A\u0647", cur: "120 \u062C\u0646\u064A\u0647", img: sl_frf_default2, photos: [{ src: sl_frf_default, alt: "\u0633\u0644\u0633\u0644\u0647 \u0641\u0631\u0641\u0634\u0647\u060C \u0633\u062A\u0627\u0644\u0633 \u0628\u064A\u0648\u0631\u060C \u0623\u0631\u0628\u0639 \u0623\u0634\u0643\u0627\u0644" }], note: ["Material: Stainless steel pure"], options: { label: "\u0627\u0644\u0634\u0643\u0644", values: ["\u0641\u0631\u0627\u0634\u0627\u062A", "\u0642\u0644\u0648\u0628", "\u062F\u0648\u0627\u064A\u0631", "\u0648\u0631\u0642 \u0634\u062C\u0631"], noun: "\u0627\u0644\u0634\u0643\u0644" } },
+    { id: "p18", name: "\u0637\u0642\u0645 \u062F\u0647\u0628 \u0633\u0646\u0628\u0644\u0647", badge: "NEW", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: set_snb_default2, photos: [{ src: set_snb_default, alt: "\u0637\u0642\u0645 \u062F\u0647\u0628 \u0633\u0646\u0628\u0644\u0647\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Material: Gold plated"] },
     { id: "p15", name: "\u0633\u0644\u0633\u0644\u0647 \u0628\u062C\u0639\u0647", badge: "NEW", price: "130 \u062C\u0646\u064A\u0647", cur: "130 \u062C\u0646\u064A\u0647", img: sbg_gold_default2, photos: [{ src: sbg_gold_default, alt: "\u0633\u0644\u0633\u0644\u0647 \u0628\u062C\u0639\u0647\u060C \u062C\u0648\u0644\u062F" }, { src: sbg_silver_default, alt: "\u0633\u0644\u0633\u0644\u0647 \u0628\u062C\u0639\u0647\u060C \u0633\u064A\u0644\u06A4\u0631" }], options: { label: "\u0627\u0644\u0644\u0648\u0646", values: ["\u062C\u0648\u0644\u062F", "\u0633\u064A\u0644\u06A4\u0631"], noun: "\u0627\u0644\u0644\u0648\u0646" }, byValue: { "\u062C\u0648\u0644\u062F": { src: sbg_gold_default, thumb: sbg_gold_default2, alt: "\u0633\u0644\u0633\u0644\u0647 \u0628\u062C\u0639\u0647\u060C \u062C\u0648\u0644\u062F" }, "\u0633\u064A\u0644\u06A4\u0631": { src: sbg_silver_default, thumb: sbg_silver_default2, alt: "\u0633\u0644\u0633\u0644\u0647 \u0628\u062C\u0639\u0647\u060C \u0633\u064A\u0644\u06A4\u0631" } } },
     { id: "p14", name: "\u0645\u0646\u0638\u0645 \u062E\u0648\u0627\u062A\u0645", badge: "NEW", price: "125 \u062C\u0646\u064A\u0647", cur: "125 \u062C\u0646\u064A\u0647", img: rg_org_default2, photos: [{ src: rg_org_default, alt: "\u0645\u0646\u0638\u0645 \u062E\u0648\u0627\u062A\u0645\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }] },
     { id: "p13", name: "\u0637\u0642\u0645 \u062F\u0647\u0628 \u0627\u0646\u0633\u064A\u0627\u0644 \u0648\u062E\u0627\u062A\u0645", badge: "NEW", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: ts1_default2, photos: [{ src: ts1_default, alt: "\u0637\u0642\u0645 \u062F\u0647\u0628 \u0627\u0646\u0633\u064A\u0627\u0644 \u0648\u062E\u0627\u062A\u0645\u060C \u0631\u0642\u0645 1" }, { src: ts2_default, alt: "\u0637\u0642\u0645 \u062F\u0647\u0628 \u0627\u0646\u0633\u064A\u0627\u0644 \u0648\u062E\u0627\u062A\u0645\u060C \u0631\u0642\u0645 2" }, { src: ts3_default, alt: "\u0637\u0642\u0645 \u062F\u0647\u0628 \u0627\u0646\u0633\u064A\u0627\u0644 \u0648\u062E\u0627\u062A\u0645\u060C \u0631\u0642\u0645 3" }], options: { label: "\u0627\u0644\u0631\u0642\u0645", values: ["1", "2", "3"], noun: "\u0627\u0644\u0631\u0642\u0645" }, byValue: { "1": { src: ts1_default, thumb: ts1_default2, alt: "\u0637\u0642\u0645 \u062F\u0647\u0628 \u0627\u0646\u0633\u064A\u0627\u0644 \u0648\u062E\u0627\u062A\u0645\u060C \u0631\u0642\u0645 1" }, "2": { src: ts2_default, thumb: ts2_default2, alt: "\u0637\u0642\u0645 \u062F\u0647\u0628 \u0627\u0646\u0633\u064A\u0627\u0644 \u0648\u062E\u0627\u062A\u0645\u060C \u0631\u0642\u0645 2" }, "3": { src: ts3_default, thumb: ts3_default2, alt: "\u0637\u0642\u0645 \u062F\u0647\u0628 \u0627\u0646\u0633\u064A\u0627\u0644 \u0648\u062E\u0627\u062A\u0645\u060C \u0631\u0642\u0645 3" } } },
