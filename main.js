@@ -14387,9 +14387,6 @@ Error generating stack: ` + a.message + `
   // src/photos/t/ltr-1.jpg
   var ltr_1_default2 = "./assets/DRZSBOGR.jpg";
 
-  // src/photos/eye-1.jpg
-  var eye_1_default = "./assets/VLJ5CV57.jpg";
-
   // src/photos/lzr-1.jpg
   var lzr_1_default = "./assets/DGODSZEQ.jpg";
 
@@ -14506,9 +14503,6 @@ Error generating stack: ` + a.message + `
 
   // src/photos/t/drop-necklace.jpg
   var drop_necklace_default2 = "./assets/WIR3ROE3.jpg";
-
-  // src/photos/t/eye-1.jpg
-  var eye_1_default2 = "./assets/D5H2CYJM.jpg";
 
   // src/photos/t/frs-1.jpg
   var frs_1_default2 = "./assets/AKQBSB3V.jpg";
@@ -16448,6 +16442,45 @@ Error generating stack: ` + a.message + `
   // src/photos/dia-oval.jpg
   var dia_oval_default = "./assets/MFSMVKV6.jpg";
 
+  // src/photos/wal-1.jpg
+  var wal_1_default = "./assets/WGYVFGKL.jpg";
+
+  // src/photos/t/wal-1.jpg
+  var wal_1_default2 = "./assets/EESUD446.jpg";
+
+  // src/photos/wal-2.jpg
+  var wal_2_default = "./assets/2EWNYD44.jpg";
+
+  // src/photos/eye-1.jpg
+  var eye_1_default = "./assets/KAEQVQCA.jpg";
+
+  // src/photos/t/eye-1.jpg
+  var eye_1_default2 = "./assets/TJAXHYSV.jpg";
+
+  // src/photos/eyelux-1.jpg
+  var eyelux_1_default = "./assets/C5DRGBIC.jpg";
+
+  // src/photos/t/eyelux-1.jpg
+  var eyelux_1_default2 = "./assets/XMF7TFRZ.jpg";
+
+  // src/photos/plate-1.jpg
+  var plate_1_default = "./assets/EMCFJIX3.jpg";
+
+  // src/photos/t/plate-1.jpg
+  var plate_1_default2 = "./assets/SQRHVGKW.jpg";
+
+  // src/photos/names-1.jpg
+  var names_1_default = "./assets/B47WBJUE.jpg";
+
+  // src/photos/t/names-1.jpg
+  var names_1_default2 = "./assets/25SJQING.jpg";
+
+  // src/photos/cab-1.jpg
+  var cab_1_default = "./assets/LJO4ZZEE.jpg";
+
+  // src/photos/t/cab-1.jpg
+  var cab_1_default2 = "./assets/I6VJ2SIX.jpg";
+
   // src/photos/chain2.jpg
   var chain2_default = "./assets/P3XGUHSJ.jpg";
 
@@ -17138,6 +17171,12 @@ Error generating stack: ` + a.message + `
     "\u062F\u0648\u0633\u064A \u0627\u0628\u0639\u062A\u064A \u0627\u0644\u0637\u0644\u0628\u060C \u0647\u062A\u0641\u062A\u062D \u0631\u0633\u0627\u0644\u0629 \u0648\u0627\u062A\u0633\u0627\u0628 \u0641\u064A\u0647\u0627 \u0627\u0644\u0637\u0644\u0628 \u0648\u0627\u0644\u0634\u062D\u0646 \u0648\u0627\u0644\u0625\u062C\u0645\u0627\u0644\u064A \u0648\u0637\u0631\u064A\u0642\u0629 \u0627\u0644\u062F\u0641\u0639\u060C \u0648\u0643\u0645\u0644\u064A \u0627\u0633\u0645\u0643 \u0648\u0639\u0646\u0648\u0627\u0646\u0643 \u0648\u0631\u0642\u0645\u064A\u0646 \u0645\u0648\u0628\u0627\u064A\u0644."
   ];
   var ACC_PRODUCTS = [
+    { id: "p30", name: "\u0627\u0646\u0633\u064A\u0627\u0644 \u0643\u0627\u0628\u0644\u0632 \u062D\u0631\u0648\u0641", sec: "custom", badge: "NEW", price: "180 \u062C\u0646\u064A\u0647", cur: "180 \u062C\u0646\u064A\u0647", img: cab_1_default2, photos: [{ src: cab_1_default, alt: "\u0627\u0646\u0633\u064A\u0627\u0644 \u0643\u0627\u0628\u0644\u0632 \u062D\u0631\u0648\u0641\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], letter: true, options2: { label: "\u0627\u0644\u0644\u0648\u0646", values: ["\u0641\u0636\u0629", "\u062C\u0648\u0644\u062F"] } },
+    { id: "p29", name: "\u0645\u0627\u062F\u0644\u064A\u0647 \u0627\u0633\u0627\u0645\u064A", sec: "custom", badge: "NEW", price: "200 \u062C\u0646\u064A\u0647", cur: "200 \u062C\u0646\u064A\u0647", img: names_1_default2, photos: [{ src: names_1_default, alt: "\u0645\u0627\u062F\u0644\u064A\u0647 \u0627\u0633\u0627\u0645\u064A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Material: Brass plated", "\u0627\u0644\u062D\u0641\u0631 \u0628\u0627\u0644\u0627\u0633\u0645 \u0645\u0646 \u0639\u0646\u062F\u0643"] },
+    { id: "p28", name: "\u0645\u0627\u062F\u0644\u064A\u0647 \u0646\u0645\u0631", sec: "custom", badge: "NEW", price: "200 \u062C\u0646\u064A\u0647", cur: "200 \u062C\u0646\u064A\u0647", img: plate_1_default2, photos: [{ src: plate_1_default, alt: "\u0645\u0627\u062F\u0644\u064A\u0647 \u0646\u0645\u0631\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Material: Brass plated", "\u0627\u0644\u062D\u0641\u0631 \u0628\u0627\u0644\u0627\u0633\u0645 \u0648\u0627\u0644\u062A\u0627\u0631\u064A\u062E \u0645\u0646 \u0639\u0646\u062F\u0643"] },
+    { id: "p25", name: "\u0645\u062D\u0641\u0638\u0647", sec: "custom", badge: "NEW", price: "180 \u062C\u0646\u064A\u0647", cur: "180 \u062C\u0646\u064A\u0647", img: wal_1_default2, photos: [{ src: wal_1_default, alt: "\u0645\u062D\u0641\u0638\u0647\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 2" }, { src: wal_2_default, alt: "\u0645\u062D\u0641\u0638\u0647\u060C \u0635\u0648\u0631\u0629 2 \u0645\u0646 2" }], options: { label: "\u0627\u0644\u062D\u0641\u0631", values: ["\u062D\u0641\u0631 \u0628\u0631\u0627", "\u062D\u0641\u0631 \u0628\u0631\u0627 \u0648 \u062C\u0648\u0629", "\u062D\u0641\u0631 \u0628\u0631\u0627 \u0648 \u062C\u0648\u0629 \u0648 \u0643\u0627\u0631\u062A", "\u062D\u0641\u0631 \u0628\u0631\u0627 \u0648 \u062C\u0648\u0629 \u0648 \u0639\u064A\u0648\u0646 \u0623\u0648 \u0635\u0648\u0631\u0629", "\u062D\u0641\u0631 \u0628\u0631\u0627 \u0648 \u062C\u0648\u0629 \u0648 \u0643\u0627\u0631\u062A \u0648 \u0639\u064A\u0648\u0646 \u0623\u0648 \u0635\u0648\u0631\u0629"], prices: ["180 \u062C\u0646\u064A\u0647", "200 \u062C\u0646\u064A\u0647", "220 \u062C\u0646\u064A\u0647", "260 \u062C\u0646\u064A\u0647", "280 \u062C\u0646\u064A\u0647"], noun: "\u0627\u0644\u062D\u0641\u0631" }, options2: { label: "\u0627\u0644\u0644\u0648\u0646", values: ["\u0627\u0633\u0648\u062F", "\u0628\u0646\u064A", "\u0647\u0627\u06A4\u0627\u0646"] } },
+    { id: "p26", name: "\u0627\u0646\u0633\u064A\u0627\u0644 \u0639\u064A\u0648\u0646", sec: "custom", badge: "NEW", price: "150 \u062C\u0646\u064A\u0647", cur: "150 \u062C\u0646\u064A\u0647", img: eye_1_default2, photos: [{ src: eye_1_default, alt: "\u0627\u0646\u0633\u064A\u0627\u0644 \u0639\u064A\u0648\u0646\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Material: Stainless steel", "\u0627\u0644\u062D\u0641\u0631 \u0628\u0635\u0648\u0631\u0629 \u0645\u0646 \u0639\u0646\u062F\u0643"] },
+    { id: "p27", name: "\u0627\u0646\u0633\u064A\u0627\u0644 \u0644\u0648\u0643\u0633 \u0639\u064A\u0648\u0646", sec: "custom", badge: "NEW", price: "220 \u062C\u0646\u064A\u0647", cur: "220 \u062C\u0646\u064A\u0647", img: eyelux_1_default2, photos: [{ src: eyelux_1_default, alt: "\u0627\u0646\u0633\u064A\u0627\u0644 \u0644\u0648\u0643\u0633 \u0639\u064A\u0648\u0646\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Material: Stainless steel", "\u0627\u0644\u062D\u0641\u0631 \u0628\u0635\u0648\u0631\u0629 \u0645\u0646 \u0639\u0646\u062F\u0643"] },
     { id: "p24", name: "Diamond ring \u{1F48E}", badge: "NEW", price: "160 \u062C\u0646\u064A\u0647", cur: "160 \u062C\u0646\u064A\u0647", img: dia_marq_default2, photos: [{ src: dia_marq_default, alt: "Diamond ring\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 2" }, { src: dia_oval_default, alt: "Diamond ring\u060C \u0635\u0648\u0631\u0629 2 \u0645\u0646 2" }], note: ["Material: Gold plated"] },
     { id: "p23", name: "\u062D\u0644\u0642 MAR", badge: "NEW", price: "140 \u062C\u0646\u064A\u0647", cur: "140 \u062C\u0646\u064A\u0647", img: mar_1_default2, photos: [{ src: mar_1_default, alt: "\u062D\u0644\u0642 MAR\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 2" }, { src: mar_2_default, alt: "\u062D\u0644\u0642 MAR \u0639\u0644\u0649 \u0627\u0644\u0648\u062F\u0646\u060C \u0635\u0648\u0631\u0629 2 \u0645\u0646 2" }], note: ["Material: Gold plated", "Stone: Zircon"] },
     { id: "p22", name: "\u0633\u0644\u0633\u0644\u0647 \u0642\u0631\u0646 \u0641\u0644\u0641\u0644", badge: "NEW", price: "120 \u062C\u0646\u064A\u0647", cur: "120 \u062C\u0646\u064A\u0647", img: sl_filfil_default2, photos: [{ src: sl_filfil_default, alt: "\u0633\u0644\u0633\u0644\u0647 \u0642\u0631\u0646 \u0641\u0644\u0641\u0644\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Material: Stainless steel"] },
@@ -17736,6 +17775,7 @@ Error generating stack: ` + a.message + `
     const itemLines = items.map((i, n) => {
       let line = n + 1 + ") " + i.name + "\n\u0627\u0644\u0643\u0645\u064A\u0629: " + i.q + "\n\u0627\u0644\u0633\u0639\u0631: " + num(i.cur) + " \u062C\u0646\u064A\u0647 \u0644\u0644\u0642\u0637\u0639\u0629 = " + num(i.cur) * i.q + " \u062C\u0646\u064A\u0647";
       if (i.choice && i.choice.value) line += "\n" + i.choice.label + ": " + i.choice.value;
+      if (i.choice2 && i.choice2.value) line += "\n" + i.choice2.label + ": " + i.choice2.value;
       if (i.name === "\u0633\u0644\u0633\u0644\u0647 \u062D\u0631\u0648\u0641 \u0648\u0639\u064A\u0646") line += "\n\u0627\u0644\u062D\u0631\u0641:";
       return line;
     });
@@ -17772,10 +17812,11 @@ Error generating stack: ` + a.message + `
     items.forEach((p, i) => {
       const k = pkey(p);
       const chosen = opts[k] || "";
+      const chosen2 = opts[k + "::2"] || "";
       const optIdx = p.options && p.options.prices ? p.options.values.indexOf(chosen) : -1;
       const optPrice = optIdx >= 0 ? p.options.prices[optIdx] : null;
       const shownPrice = optPrice || p.price;
-      const blocked = !!(p.options || p.letter) && !chosen;
+      const blocked = !!(p.options || p.letter) && !chosen || !!p.options2 && !chosen2;
       const vp2 = p.byValue && chosen ? p.byValue[chosen] : null;
       const cardImg = vp2 ? vp2.thumb : p.img;
       const cardAlt = vp2 ? vp2.alt : p.name;
@@ -17792,6 +17833,13 @@ Error generating stack: ` + a.message + `
             p.options.values.map((v, vi2) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", { value: v, children: p.options.prices ? `${v} \xB7 ${p.options.prices[vi2]}` : v }, v))
           ] })
         ] }) : null,
+        p.options2 ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", { className: "joud-opt", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: p.options2.label }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", { value: chosen2, onChange: (e6) => setOpt(k + "::2", e6.target.value), children: [
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", { value: "", children: `\u0627\u062E\u062A\u0627\u0631\u064A ${p.options2.label}` }),
+            p.options2.values.map((v) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", { value: v, children: v }, v))
+          ] })
+        ] }) : null,
         p.letter ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", { className: "joud-opt", children: [
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "\u0627\u0644\u062D\u0631\u0641 (A-Z\u060C \u0645\u0627\u0639\u062F\u0627 W)" }),
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", { value: chosen, onChange: (e6) => setOpt(k, e6.target.value.toUpperCase().split("").filter((c) => LETTERS.indexOf(c) >= 0).join("").slice(0, 1)), placeholder: "A", dir: "ltr", maxLength: 1 })
@@ -17801,7 +17849,7 @@ Error generating stack: ` + a.message + `
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", onClick: () => setQty(k, (cart[k] || 0) - 1), "aria-label": "\u0646\u0642\u0635", children: "\u2212" }),
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: cart[k] }),
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", onClick: () => setQty(k, (cart[k] || 0) + 1), "aria-label": "\u0632\u0648\u062F", children: "+" })
-        ] }) : blocked ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-gwait", children: p.letter ? "\u0627\u0643\u062A\u0628\u064A \u0627\u0644\u062D\u0631\u0641 \u0627\u0644\u0623\u0648\u0644" : `\u0627\u062E\u062A\u0627\u0631\u064A ${p.options?.noun || "\u0627\u0644\u0631\u0642\u0645"} \u0627\u0644\u0623\u0648\u0644` }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "joud-gbtn", onClick: () => setQty(k, 1), children: "\u0623\u0636\u064A\u0641\u064A \u0644\u0644\u0637\u0644\u0628" }) : null
+        ] }) : blocked ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-gwait", children: p.letter ? "\u0627\u0643\u062A\u0628\u064A \u0627\u0644\u062D\u0631\u0641 \u0627\u0644\u0623\u0648\u0644" : chosen && p.options2 ? `\u0627\u062E\u062A\u0627\u0631\u064A ${p.options2.label}` : `\u0627\u062E\u062A\u0627\u0631\u064A ${p.options?.noun || "\u0627\u0644\u0631\u0642\u0645"} \u0627\u0644\u0623\u0648\u0644` }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "joud-gbtn", onClick: () => setQty(k, 1), children: "\u0623\u0636\u064A\u0641\u064A \u0644\u0644\u0637\u0644\u0628" }) : null
       ] }, k));
       const rowEnd = i % 2 === 1 || i === items.length - 1;
       if (rowEnd) {
@@ -17826,7 +17874,8 @@ Error generating stack: ` + a.message + `
     { k: "ring", label: "\u062E\u0648\u0627\u062A\u0645" },
     { k: "combo", label: "\u0643\u0648\u0645\u0628\u0648" },
     { k: "watch", label: "\u0633\u0627\u0639\u0627\u062A" },
-    { k: "org", label: "\u0645\u0646\u0638\u0645\u0627\u062A" }
+    { k: "org", label: "\u0645\u0646\u0638\u0645\u0627\u062A" },
+    { k: "custom", label: "\u0627\u0644\u0639\u0645\u0648\u0644\u0647" }
   ];
   var ACC_CAT_FIX = {
     "\u0627\u0646\u062A \u0639\u0645\u0631\u064A": "chain",
@@ -17841,6 +17890,7 @@ Error generating stack: ` + a.message + `
     "\u0637\u0642\u0645 \u0643\u0627\u0631\u062A\u064A\u0631 \u062A\u0631\u064A\u0628\u0644 \u0645\u0646\u0642\u0648\u0634": "brace"
   };
   function accCat(name) {
+    if (/عموله|عمولة|custom/i.test(name)) return "custom";
     const fixed = ACC_CAT_FIX[name];
     if (fixed) return fixed;
     const l = name.toLowerCase();
@@ -17869,9 +17919,10 @@ Error generating stack: ` + a.message + `
     const lines = all.filter((p) => (cart[pkey(p)] || 0) > 0).map((p) => {
       const chosen = opts[pkey(p)] || "";
       const choice = p.options ? { label: p.options.label, value: chosen } : p.letter ? { label: "\u0627\u0644\u062D\u0631\u0641", value: chosen } : void 0;
+      const choice2 = p.options2 ? { label: p.options2.label, value: opts[pkey(p) + "::2"] || "" } : void 0;
       const oi2 = p.options && p.options.prices ? p.options.values.indexOf(chosen) : -1;
       const cur = oi2 >= 0 ? p.options.prices[oi2] : p.cur;
-      return { name: p.name, cur, q: cart[pkey(p)], choice };
+      return { name: p.name, cur, q: cart[pkey(p)], choice, choice2 };
     });
     const pieces = lines.reduce((a, i) => a + i.q, 0);
     const total = lines.reduce((a, i) => a + num(i.cur) * i.q, 0);
@@ -17950,7 +18001,8 @@ Error generating stack: ` + a.message + `
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", { className: "joud-ordlist", children: lines.map((l, li2) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [
         /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
           l.name,
-          l.choice && l.choice.value ? " \u2014 " + l.choice.label + " " + l.choice.value : ""
+          l.choice && l.choice.value ? " \u2014 " + l.choice.label + " " + l.choice.value : "",
+          l.choice2 && l.choice2.value ? " \xB7 " + l.choice2.label + " " + l.choice2.value : ""
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
           l.q,
@@ -18047,8 +18099,8 @@ Error generating stack: ` + a.message + `
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: tab === "hijab" ? "on" : "", onClick: () => setTab("hijab"), children: "\u0637\u0631\u062D" }),
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: tab === "bags" ? "on" : "", onClick: () => setTab("bags"), children: "\u0634\u0646\u0637" })
       ] }),
-      tab === "acc" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("nav", { className: "joud-subs", "aria-label": "\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A", children: ACC_SECTIONS.map((x) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: sec === x.k ? "on" : "", onClick: () => setSec(sec === x.k ? null : x.k), children: x.label }, x.k)) }) : null,
-      tab === "acc" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: sec === null ? ACC_PRODUCTS : ACC_PRODUCTS.filter((p) => accCat(p.name) === sec), cart, setQty, opts, setOpt }) }) : tab === "hijab" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0637\u0631\u062D", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: HIJAB_PRODUCTS, cart, setQty, opts, setOpt }) }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0634\u0646\u0637", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: BAG_PRODUCTS, cart, setQty, opts, setOpt }) }),
+      tab === "acc" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("nav", { className: "joud-subs", "aria-label": "\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A", children: ACC_SECTIONS.filter((x) => x.k !== "custom" || ACC_PRODUCTS.some((p) => (p.sec || accCat(p.name)) === "custom")).map((x) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: sec === x.k ? "on" : "", onClick: () => setSec(sec === x.k ? null : x.k), children: x.label }, x.k)) }) : null,
+      tab === "acc" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: sec === null ? ACC_PRODUCTS : ACC_PRODUCTS.filter((p) => (p.sec || accCat(p.name)) === sec), cart, setQty, opts, setOpt }) }) : tab === "hijab" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0637\u0631\u062D", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: HIJAB_PRODUCTS, cart, setQty, opts, setOpt }) }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Group, { label: "\u0634\u0646\u0637", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductGrid2, { items: BAG_PRODUCTS, cart, setQty, opts, setOpt }) }),
       /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Callout, { title: "\u0628\u064A\u062A\u0645 \u0627\u0633\u062A\u0636\u0627\u0641\u0647 \u0627\u0646\u0648\u0627\u0639 \u062C\u062F\u064A\u062F\u0647 \u064A\u0648\u0645\u064A\u0627", tone: "note", children: [
         "\u0648\u064A\u0645\u0643\u0646 \u0627\u0644\u0627\u0633\u062A\u0641\u0633\u0627\u0631 ",
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://wa.me/201030433284", target: "_blank", rel: "noopener noreferrer", style: { textDecoration: "underline" }, children: "\u0648\u0627\u062A\u0633\u0627\u0628" }),
