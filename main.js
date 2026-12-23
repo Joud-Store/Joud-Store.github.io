@@ -16214,6 +16214,24 @@ Error generating stack: ` + a.message + `
   // src/photos/t/gb3-numbers.jpg
   var gb3_numbers_default2 = "./assets/5XZR3XKT.jpg";
 
+  // src/photos/ts1.jpg
+  var ts1_default = "./assets/ZVA6JKZ5.jpg";
+
+  // src/photos/t/ts1.jpg
+  var ts1_default2 = "./assets/QMEFQ55G.jpg";
+
+  // src/photos/ts2.jpg
+  var ts2_default = "./assets/XFGAIHQU.jpg";
+
+  // src/photos/t/ts2.jpg
+  var ts2_default2 = "./assets/4KESMDDP.jpg";
+
+  // src/photos/ts3.jpg
+  var ts3_default = "./assets/VVCQWKN6.jpg";
+
+  // src/photos/t/ts3.jpg
+  var ts3_default2 = "./assets/BUZQGCLY.jpg";
+
   // src/photos/chain2.jpg
   var chain2_default = "./assets/P3XGUHSJ.jpg";
 
@@ -16904,6 +16922,7 @@ Error generating stack: ` + a.message + `
     "\u062F\u0648\u0633\u064A \u0627\u0628\u0639\u062A\u064A \u0627\u0644\u0637\u0644\u0628\u060C \u0647\u062A\u0641\u062A\u062D \u0631\u0633\u0627\u0644\u0629 \u0648\u0627\u062A\u0633\u0627\u0628 \u0641\u064A\u0647\u0627 \u0627\u0644\u0637\u0644\u0628 \u0648\u0627\u0644\u0634\u062D\u0646 \u0648\u0627\u0644\u0625\u062C\u0645\u0627\u0644\u064A \u0648\u0637\u0631\u064A\u0642\u0629 \u0627\u0644\u062F\u0641\u0639\u060C \u0648\u0643\u0645\u0644\u064A \u0627\u0633\u0645\u0643 \u0648\u0639\u0646\u0648\u0627\u0646\u0643 \u0648\u0631\u0642\u0645\u064A\u0646 \u0645\u0648\u0628\u0627\u064A\u0644."
   ];
   var ACC_PRODUCTS = [
+    { id: "p13", name: "\u0637\u0642\u0645 \u062F\u0647\u0628 \u0627\u0646\u0633\u064A\u0627\u0644 \u0648\u062E\u0627\u062A\u0645", badge: "NEW", price: "250 \u062C\u0646\u064A\u0647", cur: "250 \u062C\u0646\u064A\u0647", img: ts1_default2, photos: [{ src: ts1_default, alt: "\u0637\u0642\u0645 \u062F\u0647\u0628 \u0627\u0646\u0633\u064A\u0627\u0644 \u0648\u062E\u0627\u062A\u0645\u060C \u0631\u0642\u0645 1" }, { src: ts2_default, alt: "\u0637\u0642\u0645 \u062F\u0647\u0628 \u0627\u0646\u0633\u064A\u0627\u0644 \u0648\u062E\u0627\u062A\u0645\u060C \u0631\u0642\u0645 2" }, { src: ts3_default, alt: "\u0637\u0642\u0645 \u062F\u0647\u0628 \u0627\u0646\u0633\u064A\u0627\u0644 \u0648\u062E\u0627\u062A\u0645\u060C \u0631\u0642\u0645 3" }], options: { label: "\u0627\u0644\u0631\u0642\u0645", values: ["1", "2", "3"], noun: "\u0627\u0644\u0631\u0642\u0645" }, byValue: { "1": { src: ts1_default, thumb: ts1_default2, alt: "\u0637\u0642\u0645 \u062F\u0647\u0628 \u0627\u0646\u0633\u064A\u0627\u0644 \u0648\u062E\u0627\u062A\u0645\u060C \u0631\u0642\u0645 1" }, "2": { src: ts2_default, thumb: ts2_default2, alt: "\u0637\u0642\u0645 \u062F\u0647\u0628 \u0627\u0646\u0633\u064A\u0627\u0644 \u0648\u062E\u0627\u062A\u0645\u060C \u0631\u0642\u0645 2" }, "3": { src: ts3_default, thumb: ts3_default2, alt: "\u0637\u0642\u0645 \u062F\u0647\u0628 \u0627\u0646\u0633\u064A\u0627\u0644 \u0648\u062E\u0627\u062A\u0645\u060C \u0631\u0642\u0645 3" } } },
     { id: "p12", name: "\u0627\u0646\u0633\u064A\u0627\u0644\u0627\u062A \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F (\u0644\u0627\u0632\u0648\u0631\u062F\u064A)", badge: "NEW", price: "\u0645\u0646 190 \u062C\u0646\u064A\u0647", cur: "190 \u062C\u0646\u064A\u0647", img: gb3_numbers_default2, photos: [{ src: gb3_numbers_default, alt: "\u0627\u0646\u0633\u064A\u0627\u0644\u0627\u062A \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F \u0644\u0627\u0632\u0648\u0631\u062F\u064A\u060C \u0627\u0644\u0635\u0648\u0631\u0629 \u0627\u0644\u0645\u0631\u0642\u0645\u0629 1-5" }], note: ["Material: Gold plated"], options: { label: "\u0627\u0644\u0631\u0642\u0645", values: ["1", "2", "3", "4", "5"], prices: ["190 \u062C\u0646\u064A\u0647", "190 \u062C\u0646\u064A\u0647", "250 \u062C\u0646\u064A\u0647", "250 \u062C\u0646\u064A\u0647", "190 \u062C\u0646\u064A\u0647"], noun: "\u0627\u0644\u0631\u0642\u0645" } },
     { id: "p11", name: "\u0627\u0646\u0633\u064A\u0627\u0644\u0627\u062A \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F2", badge: "NEW", price: "190 \u062C\u0646\u064A\u0647", cur: "190 \u062C\u0646\u064A\u0647", img: gb2_numbers_default2, photos: [{ src: gb2_numbers_default, alt: "\u0627\u0646\u0633\u064A\u0627\u0644\u0627\u062A \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F2\u060C \u0627\u0644\u0635\u0648\u0631\u0629 \u0627\u0644\u0645\u0631\u0642\u0645\u0629 1-7" }], note: ["Material: Gold plated"], options: { label: "\u0627\u0644\u0631\u0642\u0645", values: ["1", "2", "3", "4", "5", "6", "7"], noun: "\u0627\u0644\u0631\u0642\u0645" } },
     { id: "p10", name: "\u0627\u0646\u0633\u064A\u0627\u0644\u0627\u062A \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F", badge: "NEW", price: "180 \u062C\u0646\u064A\u0647", cur: "180 \u062C\u0646\u064A\u0647", img: gb_numbers_default2, photos: [{ src: gb_numbers_default, alt: "\u0627\u0646\u0633\u064A\u0627\u0644\u0627\u062A \u062C\u0648\u0644\u062F \u0628\u0644\u064A\u062A\u064A\u062F\u060C \u0627\u0644\u0635\u0648\u0631\u0629 \u0627\u0644\u0645\u0631\u0642\u0645\u0629 1-6" }], note: ["Material: Gold plated"], options: { label: "\u0627\u0644\u0631\u0642\u0645", values: ["1", "2", "3", "4", "5", "6"], noun: "\u0627\u0644\u0631\u0642\u0645" } },
