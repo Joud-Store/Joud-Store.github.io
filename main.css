@@ -1585,6 +1585,13 @@ body {
   color: #161616;
   border-color: #eceae5;
 }
+.joud-pick {
+  color: #eceae5;
+  font-size: 14px;
+  text-align: center;
+  margin: 16px 6px 0;
+  line-height: 1.8;
+}
 
 html, body, #root { position: static !important; height: auto !important; min-height: 100% !important; overflow: visible !important; }
 .joud-bar { position: fixed !important; bottom: 12px !important; top: auto !important; }
