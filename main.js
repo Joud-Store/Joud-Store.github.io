@@ -16481,6 +16481,21 @@ Error generating stack: ` + a.message + `
   // src/photos/t/cab-1.jpg
   var cab_1_default2 = "./assets/I6VJ2SIX.jpg";
 
+  // src/photos/nm-1.jpg
+  var nm_1_default = "./assets/OD5BGK26.jpg";
+
+  // src/photos/t/nm-1.jpg
+  var nm_1_default2 = "./assets/SHSNYDBM.jpg";
+
+  // src/photos/ring-men-1.jpg
+  var ring_men_1_default = "./assets/5WEHHZ73.jpg";
+
+  // src/photos/t/ring-men-1.jpg
+  var ring_men_1_default2 = "./assets/W2XDTVQR.jpg";
+
+  // src/photos/ring-men-2.jpg
+  var ring_men_2_default = "./assets/VW2JNZBV.jpg";
+
   // src/photos/chain2.jpg
   var chain2_default = "./assets/P3XGUHSJ.jpg";
 
@@ -17171,6 +17186,8 @@ Error generating stack: ` + a.message + `
     "\u062F\u0648\u0633\u064A \u0627\u0628\u0639\u062A\u064A \u0627\u0644\u0637\u0644\u0628\u060C \u0647\u062A\u0641\u062A\u062D \u0631\u0633\u0627\u0644\u0629 \u0648\u0627\u062A\u0633\u0627\u0628 \u0641\u064A\u0647\u0627 \u0627\u0644\u0637\u0644\u0628 \u0648\u0627\u0644\u0634\u062D\u0646 \u0648\u0627\u0644\u0625\u062C\u0645\u0627\u0644\u064A \u0648\u0637\u0631\u064A\u0642\u0629 \u0627\u0644\u062F\u0641\u0639\u060C \u0648\u0643\u0645\u0644\u064A \u0627\u0633\u0645\u0643 \u0648\u0639\u0646\u0648\u0627\u0646\u0643 \u0648\u0631\u0642\u0645\u064A\u0646 \u0645\u0648\u0628\u0627\u064A\u0644."
   ];
   var ACC_PRODUCTS = [
+    { id: "p32", name: "\u062F\u0628\u0644\u0647 \u0633\u062A\u0627\u0644\u0633 \u0631\u062C\u0627\u0644\u064A", sec: "custom", badge: "NEW", price: "150 \u062C\u0646\u064A\u0647", cur: "150 \u062C\u0646\u064A\u0647", img: ring_men_1_default2, photos: [{ src: ring_men_1_default, alt: "\u062F\u0628\u0644\u0647 \u0633\u062A\u0627\u0644\u0633 \u0631\u062C\u0627\u0644\u064A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 2" }, { src: ring_men_2_default, alt: "\u062F\u0628\u0644\u0647 \u0633\u062A\u0627\u0644\u0633 \u0631\u062C\u0627\u0644\u064A\u060C \u0635\u0648\u0631\u0629 2 \u0645\u0646 2" }], note: ["Material: Stainless steel"], options: { label: "\u0627\u0644\u062D\u0641\u0631", values: ["\u062D\u0641\u0631 \u0628\u0631\u0627 \u0623\u0648 \u062C\u0648\u0627", "\u062D\u0641\u0631 \u0628\u0631\u0627 \u0648\u062C\u0648\u0627"], prices: ["150 \u062C\u0646\u064A\u0647", "180 \u062C\u0646\u064A\u0647"], noun: "\u0627\u0644\u062D\u0641\u0631" }, options2: { label: "\u0627\u0644\u0645\u0642\u0627\u0633", values: ["18", "19", "20", "21"] }, text: { label: "\u0627\u0644\u0627\u0633\u0645 \u0623\u0648 \u0627\u0644\u062A\u0627\u0631\u064A\u062E", placeholder: "\u0627\u0644\u0627\u0633\u0645 \u0623\u0648 \u0627\u0644\u062A\u0627\u0631\u064A\u062E" } },
+    { id: "p31", name: "\u0633\u0644\u0633\u0644\u0647 \u0627\u0633\u0627\u0645\u064A", sec: "custom", badge: "NEW", price: "100 \u062C\u0646\u064A\u0647", cur: "100 \u062C\u0646\u064A\u0647", img: nm_1_default2, photos: [{ src: nm_1_default, alt: "\u0633\u0644\u0633\u0644\u0647 \u0627\u0633\u0627\u0645\u064A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["\u0627\u0644\u0633\u0639\u0631 \u0644\u0644\u062D\u0631\u0641 \u0627\u0644\u0648\u0627\u062D\u062F"], options: { label: "\u0639\u062F\u062F \u0627\u0644\u062D\u0631\u0648\u0641", values: ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"], prices: ["100 \u062C\u0646\u064A\u0647", "200 \u062C\u0646\u064A\u0647", "300 \u062C\u0646\u064A\u0647", "400 \u062C\u0646\u064A\u0647", "500 \u062C\u0646\u064A\u0647", "600 \u062C\u0646\u064A\u0647", "700 \u062C\u0646\u064A\u0647", "800 \u062C\u0646\u064A\u0647", "900 \u062C\u0646\u064A\u0647", "1000 \u062C\u0646\u064A\u0647", "1100 \u062C\u0646\u064A\u0647", "1200 \u062C\u0646\u064A\u0647"], noun: "\u0639\u062F\u062F \u0627\u0644\u062D\u0631\u0648\u0641" }, text: { label: "\u0627\u0644\u0627\u0633\u0645", placeholder: "\u0627\u0644\u0627\u0633\u0645" } },
     { id: "p30", name: "\u0627\u0646\u0633\u064A\u0627\u0644 \u0643\u0627\u0628\u0644\u0632 \u062D\u0631\u0648\u0641", sec: "custom", badge: "NEW", price: "180 \u062C\u0646\u064A\u0647", cur: "180 \u062C\u0646\u064A\u0647", img: cab_1_default2, photos: [{ src: cab_1_default, alt: "\u0627\u0646\u0633\u064A\u0627\u0644 \u0643\u0627\u0628\u0644\u0632 \u062D\u0631\u0648\u0641\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], letter: true, options2: { label: "\u0627\u0644\u0644\u0648\u0646", values: ["\u0641\u0636\u0629", "\u062C\u0648\u0644\u062F"] } },
     { id: "p29", name: "\u0645\u0627\u062F\u0644\u064A\u0647 \u0627\u0633\u0627\u0645\u064A", sec: "custom", badge: "NEW", price: "200 \u062C\u0646\u064A\u0647", cur: "200 \u062C\u0646\u064A\u0647", img: names_1_default2, photos: [{ src: names_1_default, alt: "\u0645\u0627\u062F\u0644\u064A\u0647 \u0627\u0633\u0627\u0645\u064A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Material: Brass plated", "\u0627\u0644\u062D\u0641\u0631 \u0628\u0627\u0644\u0627\u0633\u0645 \u0645\u0646 \u0639\u0646\u062F\u0643"] },
     { id: "p28", name: "\u0645\u0627\u062F\u0644\u064A\u0647 \u0646\u0645\u0631", sec: "custom", badge: "NEW", price: "200 \u062C\u0646\u064A\u0647", cur: "200 \u062C\u0646\u064A\u0647", img: plate_1_default2, photos: [{ src: plate_1_default, alt: "\u0645\u0627\u062F\u0644\u064A\u0647 \u0646\u0645\u0631\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }], note: ["Material: Brass plated", "\u0627\u0644\u062D\u0641\u0631 \u0628\u0627\u0644\u0627\u0633\u0645 \u0648\u0627\u0644\u062A\u0627\u0631\u064A\u062E \u0645\u0646 \u0639\u0646\u062F\u0643"] },
@@ -17776,6 +17793,7 @@ Error generating stack: ` + a.message + `
       let line = n + 1 + ") " + i.name + "\n\u0627\u0644\u0643\u0645\u064A\u0629: " + i.q + "\n\u0627\u0644\u0633\u0639\u0631: " + num(i.cur) + " \u062C\u0646\u064A\u0647 \u0644\u0644\u0642\u0637\u0639\u0629 = " + num(i.cur) * i.q + " \u062C\u0646\u064A\u0647";
       if (i.choice && i.choice.value) line += "\n" + i.choice.label + ": " + i.choice.value;
       if (i.choice2 && i.choice2.value) line += "\n" + i.choice2.label + ": " + i.choice2.value;
+      if (i.choice3 && i.choice3.value) line += "\n" + i.choice3.label + ": " + i.choice3.value;
       if (i.name === "\u0633\u0644\u0633\u0644\u0647 \u062D\u0631\u0648\u0641 \u0648\u0639\u064A\u0646") line += "\n\u0627\u0644\u062D\u0631\u0641:";
       return line;
     });
@@ -17813,10 +17831,11 @@ Error generating stack: ` + a.message + `
       const k = pkey(p);
       const chosen = opts[k] || "";
       const chosen2 = opts[k + "::2"] || "";
+      const typed = opts[k + "::t"] || "";
       const optIdx = p.options && p.options.prices ? p.options.values.indexOf(chosen) : -1;
       const optPrice = optIdx >= 0 ? p.options.prices[optIdx] : null;
       const shownPrice = optPrice || p.price;
-      const blocked = !!(p.options || p.letter) && !chosen || !!p.options2 && !chosen2;
+      const blocked = !!(p.options || p.letter) && !chosen || !!p.options2 && !chosen2 || !!p.text && !typed;
       const vp2 = p.byValue && chosen ? p.byValue[chosen] : null;
       const cardImg = vp2 ? vp2.thumb : p.img;
       const cardAlt = vp2 ? vp2.alt : p.name;
@@ -17840,6 +17859,10 @@ Error generating stack: ` + a.message + `
             p.options2.values.map((v) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", { value: v, children: v }, v))
           ] })
         ] }) : null,
+        p.text ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", { className: "joud-opt", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: p.text.label }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", { value: typed, onChange: (e6) => setOpt(k + "::t", e6.target.value), placeholder: p.text.placeholder || "", dir: "auto" })
+        ] }) : null,
         p.letter ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", { className: "joud-opt", children: [
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "\u0627\u0644\u062D\u0631\u0641 (A-Z\u060C \u0645\u0627\u0639\u062F\u0627 W)" }),
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", { value: chosen, onChange: (e6) => setOpt(k, e6.target.value.toUpperCase().split("").filter((c) => LETTERS.indexOf(c) >= 0).join("").slice(0, 1)), placeholder: "A", dir: "ltr", maxLength: 1 })
@@ -17849,7 +17872,7 @@ Error generating stack: ` + a.message + `
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", onClick: () => setQty(k, (cart[k] || 0) - 1), "aria-label": "\u0646\u0642\u0635", children: "\u2212" }),
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: cart[k] }),
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", onClick: () => setQty(k, (cart[k] || 0) + 1), "aria-label": "\u0632\u0648\u062F", children: "+" })
-        ] }) : blocked ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-gwait", children: p.letter ? "\u0627\u0643\u062A\u0628\u064A \u0627\u0644\u062D\u0631\u0641 \u0627\u0644\u0623\u0648\u0644" : chosen && p.options2 ? `\u0627\u062E\u062A\u0627\u0631\u064A ${p.options2.label}` : `\u0627\u062E\u062A\u0627\u0631\u064A ${p.options?.noun || "\u0627\u0644\u0631\u0642\u0645"} \u0627\u0644\u0623\u0648\u0644` }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "joud-gbtn", onClick: () => setQty(k, 1), children: "\u0623\u0636\u064A\u0641\u064A \u0644\u0644\u0637\u0644\u0628" }) : null
+        ] }) : blocked ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-gwait", children: p.letter ? "\u0627\u0643\u062A\u0628\u064A \u0627\u0644\u062D\u0631\u0641 \u0627\u0644\u0623\u0648\u0644" : p.text && !typed ? `\u0627\u0643\u062A\u0628\u064A ${p.text.label}` : chosen && p.options2 && !chosen2 ? `\u0627\u062E\u062A\u0627\u0631\u064A ${p.options2.label}` : `\u0627\u062E\u062A\u0627\u0631\u064A ${p.options?.noun || "\u0627\u0644\u0631\u0642\u0645"} \u0627\u0644\u0623\u0648\u0644` }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "joud-gbtn", onClick: () => setQty(k, 1), children: "\u0623\u0636\u064A\u0641\u064A \u0644\u0644\u0637\u0644\u0628" }) : null
       ] }, k));
       const rowEnd = i % 2 === 1 || i === items.length - 1;
       if (rowEnd) {
@@ -17920,9 +17943,10 @@ Error generating stack: ` + a.message + `
       const chosen = opts[pkey(p)] || "";
       const choice = p.options ? { label: p.options.label, value: chosen } : p.letter ? { label: "\u0627\u0644\u062D\u0631\u0641", value: chosen } : void 0;
       const choice2 = p.options2 ? { label: p.options2.label, value: opts[pkey(p) + "::2"] || "" } : void 0;
+      const choice3 = p.text ? { label: p.text.label, value: opts[pkey(p) + "::t"] || "" } : void 0;
       const oi2 = p.options && p.options.prices ? p.options.values.indexOf(chosen) : -1;
       const cur = oi2 >= 0 ? p.options.prices[oi2] : p.cur;
-      return { name: p.name, cur, q: cart[pkey(p)], choice, choice2 };
+      return { name: p.name, cur, q: cart[pkey(p)], choice, choice2, choice3 };
     });
     const pieces = lines.reduce((a, i) => a + i.q, 0);
     const total = lines.reduce((a, i) => a + num(i.cur) * i.q, 0);
@@ -18002,7 +18026,8 @@ Error generating stack: ` + a.message + `
         /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
           l.name,
           l.choice && l.choice.value ? " \u2014 " + l.choice.label + " " + l.choice.value : "",
-          l.choice2 && l.choice2.value ? " \xB7 " + l.choice2.label + " " + l.choice2.value : ""
+          l.choice2 && l.choice2.value ? " \xB7 " + l.choice2.label + " " + l.choice2.value : "",
+          l.choice3 && l.choice3.value ? " \xB7 " + l.choice3.label + " " + l.choice3.value : ""
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
           l.q,
