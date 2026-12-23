@@ -14361,22 +14361,22 @@ Error generating stack: ` + a.message + `
   var sunmoon_default = "./assets/QUQPFQKI.jpg";
 
   // src/photos/slv-1.jpg
-  var slv_1_default = "./assets/YF3BISZY.jpg";
+  var slv_1_default = "./assets/RLPRINVL.jpg";
 
   // src/photos/slv-2.jpg
-  var slv_2_default = "./assets/PYBUHTFR.jpg";
+  var slv_2_default = "./assets/NDOVTGFF.jpg";
 
   // src/photos/slv-3.jpg
-  var slv_3_default = "./assets/A7ULXFEO.jpg";
+  var slv_3_default = "./assets/GZKXG7AH.jpg";
 
   // src/photos/slv-4.jpg
-  var slv_4_default = "./assets/OXA37DJH.jpg";
+  var slv_4_default = "./assets/F65KGBOG.jpg";
 
   // src/photos/slv-5.jpg
-  var slv_5_default = "./assets/I35Z2AMC.jpg";
+  var slv_5_default = "./assets/PWDD6KUX.jpg";
 
   // src/photos/ant-1.jpg
-  var ant_1_default = "./assets/AH2UBH6E.jpg";
+  var ant_1_default = "./assets/RVNS52RJ.jpg";
 
   // src/photos/ltr-1.jpg
   var ltr_1_default = "./assets/2L5YBZUU.jpg";
@@ -14388,10 +14388,10 @@ Error generating stack: ` + a.message + `
   var ltr_1_default2 = "./assets/2PUJNBOR.jpg";
 
   // src/photos/eye-1.jpg
-  var eye_1_default = "./assets/QE6R3NAO.jpg";
+  var eye_1_default = "./assets/VLJ5CV57.jpg";
 
   // src/photos/lzr-1.jpg
-  var lzr_1_default = "./assets/ADAO3DWH.jpg";
+  var lzr_1_default = "./assets/DGODSZEQ.jpg";
 
   // src/photos/prc-1.jpg
   var prc_1_default = "./assets/4GHAT3ZG.jpg";
@@ -14712,7 +14712,7 @@ Error generating stack: ` + a.message + `
   var psh_3_default = "./assets/2MC4RBDN.jpg";
 
   // src/photos/psh-4.jpg
-  var psh_4_default = "./assets/E3IHAXL3.jpg";
+  var psh_4_default = "./assets/OHZJ4GMB.jpg";
 
   // src/photos/psh-5.jpg
   var psh_5_default = "./assets/4ZP5SQTZ.jpg";
@@ -14721,7 +14721,7 @@ Error generating stack: ` + a.message + `
   var psh_6_default = "./assets/UJSFYF5Z.jpg";
 
   // src/photos/psh-7.jpg
-  var psh_7_default = "./assets/VMA4UYTZ.jpg";
+  var psh_7_default = "./assets/HRSJVNPF.jpg";
 
   // src/photos/t/psh-1.jpg
   var psh_1_default2 = "./assets/YKELCT56.jpg";
@@ -14745,13 +14745,13 @@ Error generating stack: ` + a.message + `
   var thai_6_default = "./assets/WW6ZUUJR.jpg";
 
   // src/photos/thai-7.jpg
-  var thai_7_default = "./assets/LMGGPB3R.jpg";
+  var thai_7_default = "./assets/54EC3VNN.jpg";
 
   // src/photos/thai-8.jpg
-  var thai_8_default = "./assets/GKD23FLZ.jpg";
+  var thai_8_default = "./assets/ZXUJFTT5.jpg";
 
   // src/photos/thai-9.jpg
-  var thai_9_default = "./assets/2NN3HNOJ.jpg";
+  var thai_9_default = "./assets/BUNBTA4N.jpg";
 
   // src/photos/t/thai-4.jpg
   var thai_4_default2 = "./assets/ALXDNZD2.jpg";
@@ -15483,7 +15483,7 @@ Error generating stack: ` + a.message + `
   var n10_1_default2 = "./assets/IWXWRI5Q.jpg";
 
   // src/photos/n11-1.jpg
-  var n11_1_default = "./assets/BA4Z6FY3.jpg";
+  var n11_1_default = "./assets/AQVA5WWT.jpg";
 
   // src/photos/t/n11-1.jpg
   var n11_1_default2 = "./assets/L35FCF7R.jpg";
@@ -15513,7 +15513,7 @@ Error generating stack: ` + a.message + `
   var n14_1_default2 = "./assets/VP6KAGKA.jpg";
 
   // src/photos/n15-1.jpg
-  var n15_1_default = "./assets/DJ7NDAB4.jpg";
+  var n15_1_default = "./assets/BNY2O62F.jpg";
 
   // src/photos/t/n15-1.jpg
   var n15_1_default2 = "./assets/NZBSKM7Q.jpg";
@@ -15747,7 +15747,7 @@ Error generating stack: ` + a.message + `
   var n50_1_default2 = "./assets/HPJKXLM7.jpg";
 
   // src/photos/n51-1.jpg
-  var n51_1_default = "./assets/DPPUUX6V.jpg";
+  var n51_1_default = "./assets/L75LVK6G.jpg";
 
   // src/photos/t/n51-1.jpg
   var n51_1_default2 = "./assets/FR3NNLL6.jpg";
@@ -16059,7 +16059,7 @@ Error generating stack: ` + a.message + `
   var n34_1_default2 = "./assets/LGNDI22H.jpg";
 
   // src/photos/h1-1.jpg
-  var h1_1_default = "./assets/DRJZ343M.jpg";
+  var h1_1_default = "./assets/TBIUZEBU.jpg";
 
   // src/photos/t/h1-1.jpg
   var h1_1_default2 = "./assets/5OINTWYJ.jpg";
@@ -16068,10 +16068,10 @@ Error generating stack: ` + a.message + `
   var h1_2_default = "./assets/DZBKZSRR.jpg";
 
   // src/photos/h1-3.jpg
-  var h1_3_default = "./assets/CPA26SOL.jpg";
+  var h1_3_default = "./assets/APFNOQLK.jpg";
 
   // src/photos/h1-4.jpg
-  var h1_4_default = "./assets/UADCYMHY.jpg";
+  var h1_4_default = "./assets/VQ7JHKF7.jpg";
 
   // src/photos/bag-01.jpg
   var bag_01_default = "./assets/QKLMIEZJ.jpg";
@@ -16086,37 +16086,37 @@ Error generating stack: ` + a.message + `
   var bag_02_default2 = "./assets/ATAU3DNA.jpg";
 
   // src/photos/bag-03.jpg
-  var bag_03_default = "./assets/4FXB7R3L.jpg";
+  var bag_03_default = "./assets/5QEWJGWG.jpg";
 
   // src/photos/t/bag-03.jpg
   var bag_03_default2 = "./assets/FW2KA2YY.jpg";
 
   // src/photos/bag-04.jpg
-  var bag_04_default = "./assets/4LKHHULF.jpg";
+  var bag_04_default = "./assets/4M5C7XTF.jpg";
 
   // src/photos/t/bag-04.jpg
   var bag_04_default2 = "./assets/RQT3HXOJ.jpg";
 
   // src/photos/bag-05.jpg
-  var bag_05_default = "./assets/XBROKWCN.jpg";
+  var bag_05_default = "./assets/DOUVKENP.jpg";
 
   // src/photos/t/bag-05.jpg
   var bag_05_default2 = "./assets/37FGNGE4.jpg";
 
   // src/photos/bag-06.jpg
-  var bag_06_default = "./assets/K3GRKHIE.jpg";
+  var bag_06_default = "./assets/M22HANMC.jpg";
 
   // src/photos/t/bag-06.jpg
   var bag_06_default2 = "./assets/QDBZ4CBC.jpg";
 
   // src/photos/bag-07.jpg
-  var bag_07_default = "./assets/LKOBF7HD.jpg";
+  var bag_07_default = "./assets/62LK6VRB.jpg";
 
   // src/photos/t/bag-07.jpg
   var bag_07_default2 = "./assets/GH3BWH5X.jpg";
 
   // src/photos/bag-08.jpg
-  var bag_08_default = "./assets/NCIB6A5O.jpg";
+  var bag_08_default = "./assets/RDKF4GVM.jpg";
 
   // src/photos/t/bag-08.jpg
   var bag_08_default2 = "./assets/3ZAOPLQ2.jpg";
@@ -16278,73 +16278,73 @@ Error generating stack: ` + a.message + `
   var tote_brown_default2 = "./assets/LV57XDWD.jpg";
 
   // src/photos/lvb-olive.jpg
-  var lvb_olive_default = "./assets/AU7EVFD6.jpg";
+  var lvb_olive_default = "./assets/TXFDODGX.jpg";
 
   // src/photos/t/lvb-olive.jpg
   var lvb_olive_default2 = "./assets/MKT7GME4.jpg";
 
   // src/photos/lvb-black.jpg
-  var lvb_black_default = "./assets/EAPU3DJ6.jpg";
+  var lvb_black_default = "./assets/SBOI43GR.jpg";
 
   // src/photos/t/lvb-black.jpg
   var lvb_black_default2 = "./assets/USB4C4LT.jpg";
 
   // src/photos/lvb-red.jpg
-  var lvb_red_default = "./assets/KLS356BC.jpg";
+  var lvb_red_default = "./assets/TZ44NMAQ.jpg";
 
   // src/photos/t/lvb-red.jpg
   var lvb_red_default2 = "./assets/BHPHPXAK.jpg";
 
   // src/photos/lvb-brown.jpg
-  var lvb_brown_default = "./assets/N2CZZNJC.jpg";
+  var lvb_brown_default = "./assets/VOXPPBRM.jpg";
 
   // src/photos/t/lvb-brown.jpg
   var lvb_brown_default2 = "./assets/5H5UO3IW.jpg";
 
   // src/photos/lvb-pink.jpg
-  var lvb_pink_default = "./assets/TW3OM2FM.jpg";
+  var lvb_pink_default = "./assets/U4BA7YT6.jpg";
 
   // src/photos/t/lvb-pink.jpg
   var lvb_pink_default2 = "./assets/WM3FAS6Z.jpg";
 
   // src/photos/lvb-white.jpg
-  var lvb_white_default = "./assets/MPFH4YJQ.jpg";
+  var lvb_white_default = "./assets/6563KK5V.jpg";
 
   // src/photos/t/lvb-white.jpg
   var lvb_white_default2 = "./assets/C27MLSWV.jpg";
 
   // src/photos/lvb-cream.jpg
-  var lvb_cream_default = "./assets/32LYLQL7.jpg";
+  var lvb_cream_default = "./assets/44GTF5JM.jpg";
 
   // src/photos/t/lvb-cream.jpg
   var lvb_cream_default2 = "./assets/OBK5HJ7U.jpg";
 
   // src/photos/bag3-burgundy.jpg
-  var bag3_burgundy_default = "./assets/6H7EUAYK.jpg";
+  var bag3_burgundy_default = "./assets/UGQA2PRP.jpg";
 
   // src/photos/t/bag3-burgundy.jpg
   var bag3_burgundy_default2 = "./assets/B7KV4MDG.jpg";
 
   // src/photos/bag3-brown.jpg
-  var bag3_brown_default = "./assets/PUKIKI76.jpg";
+  var bag3_brown_default = "./assets/7M7ZWGZ5.jpg";
 
   // src/photos/t/bag3-brown.jpg
   var bag3_brown_default2 = "./assets/6SMUCO6U.jpg";
 
   // src/photos/bag3-white.jpg
-  var bag3_white_default = "./assets/4NLEFQPR.jpg";
+  var bag3_white_default = "./assets/YZI7THNY.jpg";
 
   // src/photos/t/bag3-white.jpg
   var bag3_white_default2 = "./assets/4ZMYR4Y3.jpg";
 
   // src/photos/bag3-black.jpg
-  var bag3_black_default = "./assets/7DUDQRJ4.jpg";
+  var bag3_black_default = "./assets/D5TR62IN.jpg";
 
   // src/photos/t/bag3-black.jpg
   var bag3_black_default2 = "./assets/64UWBZ4W.jpg";
 
   // src/photos/bag3-grey.jpg
-  var bag3_grey_default = "./assets/3K44ZXFQ.jpg";
+  var bag3_grey_default = "./assets/4EGJXIDA.jpg";
 
   // src/photos/t/bag3-grey.jpg
   var bag3_grey_default2 = "./assets/DUS77HCC.jpg";
@@ -16362,13 +16362,13 @@ Error generating stack: ` + a.message + `
   var bag4_white_default2 = "./assets/GUPVZ6RB.jpg";
 
   // src/photos/bag4-beige.jpg
-  var bag4_beige_default = "./assets/VTSUYIJ5.jpg";
+  var bag4_beige_default = "./assets/NASKE5PY.jpg";
 
   // src/photos/t/bag4-beige.jpg
   var bag4_beige_default2 = "./assets/53G4Q7BO.jpg";
 
   // src/photos/bag4-black.jpg
-  var bag4_black_default = "./assets/XERRPWQP.jpg";
+  var bag4_black_default = "./assets/IWRF5AZZ.jpg";
 
   // src/photos/t/bag4-black.jpg
   var bag4_black_default2 = "./assets/SWEA7K3U.jpg";
@@ -16380,19 +16380,19 @@ Error generating stack: ` + a.message + `
   var bag4_red_default2 = "./assets/J42ZI736.jpg";
 
   // src/photos/bag4-brown.jpg
-  var bag4_brown_default = "./assets/PH4GFC5E.jpg";
+  var bag4_brown_default = "./assets/QRHIMMB5.jpg";
 
   // src/photos/t/bag4-brown.jpg
   var bag4_brown_default2 = "./assets/26MGF4S3.jpg";
 
   // src/photos/bag4-gold.jpg
-  var bag4_gold_default = "./assets/JVUCNNUL.jpg";
+  var bag4_gold_default = "./assets/QSHV2QIK.jpg";
 
   // src/photos/t/bag4-gold.jpg
   var bag4_gold_default2 = "./assets/UX2EOJ26.jpg";
 
   // src/photos/bag4-silver.jpg
-  var bag4_silver_default = "./assets/JG7SJ5HS.jpg";
+  var bag4_silver_default = "./assets/4QZ2TFWM.jpg";
 
   // src/photos/t/bag4-silver.jpg
   var bag4_silver_default2 = "./assets/QCQRMOQF.jpg";
@@ -16410,7 +16410,7 @@ Error generating stack: ` + a.message + `
   var bag5_burgundy_default2 = "./assets/7S5ZO42L.jpg";
 
   // src/photos/bag5-mint.jpg
-  var bag5_mint_default = "./assets/RFJXQM4P.jpg";
+  var bag5_mint_default = "./assets/JJFM7QBL.jpg";
 
   // src/photos/t/bag5-mint.jpg
   var bag5_mint_default2 = "./assets/GEMR3DWI.jpg";
@@ -16428,7 +16428,7 @@ Error generating stack: ` + a.message + `
   var bag5_black_default2 = "./assets/G5P5BL7M.jpg";
 
   // src/photos/bag5-cream.jpg
-  var bag5_cream_default = "./assets/YMJUFQAS.jpg";
+  var bag5_cream_default = "./assets/LZVGQFGN.jpg";
 
   // src/photos/t/bag5-cream.jpg
   var bag5_cream_default2 = "./assets/ZBU73QWN.jpg";
@@ -16440,61 +16440,61 @@ Error generating stack: ` + a.message + `
   var bag40_burgundy_default2 = "./assets/RHFBASQM.jpg";
 
   // src/photos/shein-black.jpg
-  var shein_black_default = "./assets/77LHKAE5.jpg";
+  var shein_black_default = "./assets/RVER4ULB.jpg";
 
   // src/photos/t/shein-black.jpg
   var shein_black_default2 = "./assets/N76ERZAY.jpg";
 
   // src/photos/shein-brown.jpg
-  var shein_brown_default = "./assets/IXYDN3CA.jpg";
+  var shein_brown_default = "./assets/FQPN7JKZ.jpg";
 
   // src/photos/t/shein-brown.jpg
   var shein_brown_default2 = "./assets/A4XD25K2.jpg";
 
   // src/photos/shein-beige.jpg
-  var shein_beige_default = "./assets/RM7MVGPB.jpg";
+  var shein_beige_default = "./assets/J2CZUP6W.jpg";
 
   // src/photos/t/shein-beige.jpg
   var shein_beige_default2 = "./assets/RIKJAIN5.jpg";
 
   // src/photos/shein-white.jpg
-  var shein_white_default = "./assets/4BXFVIPL.jpg";
+  var shein_white_default = "./assets/IRNPFLTL.jpg";
 
   // src/photos/t/shein-white.jpg
   var shein_white_default2 = "./assets/JJUT4R2F.jpg";
 
   // src/photos/shein-burgundy.jpg
-  var shein_burgundy_default = "./assets/LX3BRRUP.jpg";
+  var shein_burgundy_default = "./assets/TPDLXDZR.jpg";
 
   // src/photos/t/shein-burgundy.jpg
   var shein_burgundy_default2 = "./assets/TLCRNY7E.jpg";
 
   // src/photos/v-pink.jpg
-  var v_pink_default = "./assets/EIEGPUG4.jpg";
+  var v_pink_default = "./assets/ZNUQ6PWF.jpg";
 
   // src/photos/t/v-pink.jpg
   var v_pink_default2 = "./assets/AD5H2FZR.jpg";
 
   // src/photos/v-black.jpg
-  var v_black_default = "./assets/7YZIF7UV.jpg";
+  var v_black_default = "./assets/RYXH7JMZ.jpg";
 
   // src/photos/t/v-black.jpg
   var v_black_default2 = "./assets/TWTRXQEZ.jpg";
 
   // src/photos/v-red.jpg
-  var v_red_default = "./assets/6RCKJ6OW.jpg";
+  var v_red_default = "./assets/MBQXF56L.jpg";
 
   // src/photos/t/v-red.jpg
   var v_red_default2 = "./assets/232OAXJF.jpg";
 
   // src/photos/v-mint.jpg
-  var v_mint_default = "./assets/GYJX32IP.jpg";
+  var v_mint_default = "./assets/EDIVZ7TO.jpg";
 
   // src/photos/t/v-mint.jpg
   var v_mint_default2 = "./assets/VIFFPT4A.jpg";
 
   // src/photos/v-white.jpg
-  var v_white_default = "./assets/YKZSXYPH.jpg";
+  var v_white_default = "./assets/KZA2P5NM.jpg";
 
   // src/photos/t/v-white.jpg
   var v_white_default2 = "./assets/JOD7BCJT.jpg";
@@ -16506,7 +16506,7 @@ Error generating stack: ` + a.message + `
   var v_brown_default2 = "./assets/Q7R45VE4.jpg";
 
   // src/photos/v-green.jpg
-  var v_green_default = "./assets/RWGA3FGQ.jpg";
+  var v_green_default = "./assets/ISTRZ5A4.jpg";
 
   // src/photos/t/v-green.jpg
   var v_green_default2 = "./assets/A6MUHGVP.jpg";
@@ -16518,43 +16518,43 @@ Error generating stack: ` + a.message + `
   var okh_beige_default2 = "./assets/AEOVRAG3.jpg";
 
   // src/photos/okh-black.jpg
-  var okh_black_default = "./assets/NMPUPLUE.jpg";
+  var okh_black_default = "./assets/FQHCQXZW.jpg";
 
   // src/photos/t/okh-black.jpg
   var okh_black_default2 = "./assets/V6XAWD36.jpg";
 
   // src/photos/okh-beige-black.jpg
-  var okh_beige_black_default = "./assets/EGN57NY7.jpg";
+  var okh_beige_black_default = "./assets/72T72MPN.jpg";
 
   // src/photos/t/okh-beige-black.jpg
   var okh_beige_black_default2 = "./assets/SEBRXJCI.jpg";
 
   // src/photos/okh-green.jpg
-  var okh_green_default = "./assets/NPV2W7VS.jpg";
+  var okh_green_default = "./assets/EPFJPMFO.jpg";
 
   // src/photos/t/okh-green.jpg
   var okh_green_default2 = "./assets/JQEDMIT2.jpg";
 
   // src/photos/bir-burgundy.jpg
-  var bir_burgundy_default = "./assets/6LZ4RZLO.jpg";
+  var bir_burgundy_default = "./assets/W5S667FJ.jpg";
 
   // src/photos/t/bir-burgundy.jpg
   var bir_burgundy_default2 = "./assets/H3667PJ3.jpg";
 
   // src/photos/bir-white.jpg
-  var bir_white_default = "./assets/AY2ZUM26.jpg";
+  var bir_white_default = "./assets/MVTV2AIL.jpg";
 
   // src/photos/t/bir-white.jpg
   var bir_white_default2 = "./assets/FIB7RLZV.jpg";
 
   // src/photos/bir-pink.jpg
-  var bir_pink_default = "./assets/5A42G6YM.jpg";
+  var bir_pink_default = "./assets/6W7X4ZTZ.jpg";
 
   // src/photos/t/bir-pink.jpg
   var bir_pink_default2 = "./assets/MVNKZ275.jpg";
 
   // src/photos/bir-black.jpg
-  var bir_black_default = "./assets/T4MEANEH.jpg";
+  var bir_black_default = "./assets/JB4IVKTL.jpg";
 
   // src/photos/t/bir-black.jpg
   var bir_black_default2 = "./assets/O73Y5LUF.jpg";
@@ -16578,28 +16578,160 @@ Error generating stack: ` + a.message + `
   var miu_brown_default2 = "./assets/EGUUTS2Q.jpg";
 
   // src/photos/miu-black.jpg
-  var miu_black_default = "./assets/XMLWWQPS.jpg";
+  var miu_black_default = "./assets/HDDQS6PQ.jpg";
 
   // src/photos/t/miu-black.jpg
   var miu_black_default2 = "./assets/PGF3S7LQ.jpg";
 
   // src/photos/miu-wine.jpg
-  var miu_wine_default = "./assets/CXFOBUUW.jpg";
+  var miu_wine_default = "./assets/TOKIACUU.jpg";
 
   // src/photos/t/miu-wine.jpg
   var miu_wine_default2 = "./assets/F3C4DWR7.jpg";
 
   // src/photos/miu-olive.jpg
-  var miu_olive_default = "./assets/KZKDJO2T.jpg";
+  var miu_olive_default = "./assets/QNJ4WNDB.jpg";
 
   // src/photos/t/miu-olive.jpg
   var miu_olive_default2 = "./assets/NPJ5VPLT.jpg";
 
   // src/photos/miu-navy.jpg
-  var miu_navy_default = "./assets/VYLZFCFH.jpg";
+  var miu_navy_default = "./assets/DCJXGOCU.jpg";
 
   // src/photos/t/miu-navy.jpg
   var miu_navy_default2 = "./assets/OP3ACW6F.jpg";
+
+  // src/photos/em-group.jpg
+  var em_group_default = "./assets/VKHQS5M4.jpg";
+
+  // src/photos/t/em-group.jpg
+  var em_group_default2 = "./assets/Z5RUMVTT.jpg";
+
+  // src/photos/em-pink.jpg
+  var em_pink_default = "./assets/WXZ7FOW6.jpg";
+
+  // src/photos/t/em-pink.jpg
+  var em_pink_default2 = "./assets/XCO4OH7E.jpg";
+
+  // src/photos/em-brown.jpg
+  var em_brown_default = "./assets/WIO3BA5E.jpg";
+
+  // src/photos/t/em-brown.jpg
+  var em_brown_default2 = "./assets/U4Z77VY7.jpg";
+
+  // src/photos/em-beige.jpg
+  var em_beige_default = "./assets/CQVQE623.jpg";
+
+  // src/photos/t/em-beige.jpg
+  var em_beige_default2 = "./assets/AFXYRNRE.jpg";
+
+  // src/photos/em-black.jpg
+  var em_black_default = "./assets/USGLM5DK.jpg";
+
+  // src/photos/t/em-black.jpg
+  var em_black_default2 = "./assets/ZTKPXK2W.jpg";
+
+  // src/photos/em-blue.jpg
+  var em_blue_default = "./assets/Q4E6KUQJ.jpg";
+
+  // src/photos/t/em-blue.jpg
+  var em_blue_default2 = "./assets/PWUDNQKX.jpg";
+
+  // src/photos/em-black2.jpg
+  var em_black2_default = "./assets/PQBZCREB.jpg";
+
+  // src/photos/em-inside.jpg
+  var em_inside_default = "./assets/QJXIEBA5.jpg";
+
+  // src/photos/bx-group.jpg
+  var bx_group_default = "./assets/V4UUQVH4.jpg";
+
+  // src/photos/t/bx-group.jpg
+  var bx_group_default2 = "./assets/3QG6BIQ6.jpg";
+
+  // src/photos/bx-black.jpg
+  var bx_black_default = "./assets/6ZBQ5JNZ.jpg";
+
+  // src/photos/t/bx-black.jpg
+  var bx_black_default2 = "./assets/3XAMUTWF.jpg";
+
+  // src/photos/bx-silver.jpg
+  var bx_silver_default = "./assets/ZSM27HXI.jpg";
+
+  // src/photos/t/bx-silver.jpg
+  var bx_silver_default2 = "./assets/4I2AAAUN.jpg";
+
+  // src/photos/bx-white.jpg
+  var bx_white_default = "./assets/7JWWNMSY.jpg";
+
+  // src/photos/t/bx-white.jpg
+  var bx_white_default2 = "./assets/UM3LQAIU.jpg";
+
+  // src/photos/bx-white2.jpg
+  var bx_white2_default = "./assets/FPDOEEZI.jpg";
+
+  // src/photos/bx-wine.jpg
+  var bx_wine_default = "./assets/TH2MVXFY.jpg";
+
+  // src/photos/t/bx-wine.jpg
+  var bx_wine_default2 = "./assets/RU7U4SJ2.jpg";
+
+  // src/photos/bx-wine2.jpg
+  var bx_wine2_default = "./assets/VJCLBXVI.jpg";
+
+  // src/photos/bx-inside.jpg
+  var bx_inside_default = "./assets/VY3N7GMZ.jpg";
+
+  // src/photos/sl-group.jpg
+  var sl_group_default = "./assets/67HBUFQ3.jpg";
+
+  // src/photos/t/sl-group.jpg
+  var sl_group_default2 = "./assets/65ZLHJ6L.jpg";
+
+  // src/photos/sl-white.jpg
+  var sl_white_default = "./assets/NCXISBAD.jpg";
+
+  // src/photos/t/sl-white.jpg
+  var sl_white_default2 = "./assets/24J44OBZ.jpg";
+
+  // src/photos/sl-beige.jpg
+  var sl_beige_default = "./assets/7NJL3RVV.jpg";
+
+  // src/photos/t/sl-beige.jpg
+  var sl_beige_default2 = "./assets/3DJUHX5T.jpg";
+
+  // src/photos/sl-black.jpg
+  var sl_black_default = "./assets/QI62WZV2.jpg";
+
+  // src/photos/t/sl-black.jpg
+  var sl_black_default2 = "./assets/EUEOEAPZ.jpg";
+
+  // src/photos/sl-yellow.jpg
+  var sl_yellow_default = "./assets/3SAZFNM5.jpg";
+
+  // src/photos/t/sl-yellow.jpg
+  var sl_yellow_default2 = "./assets/W4KEMZ72.jpg";
+
+  // src/photos/sl-red.jpg
+  var sl_red_default = "./assets/XDSXE6VG.jpg";
+
+  // src/photos/t/sl-red.jpg
+  var sl_red_default2 = "./assets/WEFSXYCX.jpg";
+
+  // src/photos/sl-olive.jpg
+  var sl_olive_default = "./assets/5NINIFZV.jpg";
+
+  // src/photos/t/sl-olive.jpg
+  var sl_olive_default2 = "./assets/SP6722EF.jpg";
+
+  // src/photos/sl-wine.jpg
+  var sl_wine_default = "./assets/HQEPWFMK.jpg";
+
+  // src/photos/t/sl-wine.jpg
+  var sl_wine_default2 = "./assets/FW6FE2KA.jpg";
+
+  // src/photos/sl-inside.jpg
+  var sl_inside_default = "./assets/MMTPEZT5.jpg";
 
   // src/App.tsx
   var import_jsx_runtime = __toESM(require_jsx_runtime());
@@ -16866,6 +16998,61 @@ Error generating stack: ` + a.message + `
     "\u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0648\u0641 \u0648\u0627\u064A\u062A"
   ];
   var BAG_PRODUCTS = [
+    {
+      id: "g14",
+      name: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634",
+      badge: "NEW",
+      price: "260 \u062C\u0646\u064A\u0647",
+      cur: "260 \u062C\u0646\u064A\u0647",
+      img: sl_group_default2,
+      photos: [{ src: sl_group_default, alt: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634 \u0643\u0644 \u0627\u0644\u0623\u0644\u0648\u0627\u0646" }, { src: sl_white_default, alt: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634 \u0627\u0628\u064A\u0636" }, { src: sl_beige_default, alt: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634 \u0628\u064A\u062C" }, { src: sl_black_default, alt: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634 \u0627\u0633\u0648\u062F" }, { src: sl_yellow_default, alt: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634 \u0627\u0635\u0641\u0631" }, { src: sl_red_default, alt: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634 \u0627\u062D\u0645\u0631" }, { src: sl_olive_default, alt: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634 \u0632\u064A\u062A\u064A" }, { src: sl_wine_default, alt: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634 \u0646\u0628\u064A\u062A\u064A" }, { src: sl_inside_default, alt: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634 \u0645\u0646 \u0627\u0644\u062F\u0627\u062E\u0644" }],
+      note: ["Size:28x18"],
+      options: { label: "\u0627\u0644\u0644\u0648\u0646", values: ["\u0627\u0628\u064A\u0636", "\u0628\u064A\u062C", "\u0627\u0633\u0648\u062F", "\u0627\u0635\u0641\u0631", "\u0627\u062D\u0645\u0631", "\u0632\u064A\u062A\u064A", "\u0646\u0628\u064A\u062A\u064A"], noun: "\u0627\u0644\u0644\u0648\u0646" },
+      byValue: {
+        "\u0627\u0628\u064A\u0636": { src: sl_white_default, thumb: sl_white_default2, alt: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634 \u0627\u0628\u064A\u0636" },
+        "\u0628\u064A\u062C": { src: sl_beige_default, thumb: sl_beige_default2, alt: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634 \u0628\u064A\u062C" },
+        "\u0627\u0633\u0648\u062F": { src: sl_black_default, thumb: sl_black_default2, alt: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634 \u0627\u0633\u0648\u062F" },
+        "\u0627\u0635\u0641\u0631": { src: sl_yellow_default, thumb: sl_yellow_default2, alt: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634 \u0627\u0635\u0641\u0631" },
+        "\u0627\u062D\u0645\u0631": { src: sl_red_default, thumb: sl_red_default2, alt: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634 \u0627\u062D\u0645\u0631" },
+        "\u0632\u064A\u062A\u064A": { src: sl_olive_default, thumb: sl_olive_default2, alt: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634 \u0632\u064A\u062A\u064A" },
+        "\u0646\u0628\u064A\u062A\u064A": { src: sl_wine_default, thumb: sl_wine_default2, alt: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634 \u0646\u0628\u064A\u062A\u064A" }
+      }
+    },
+    {
+      id: "g13",
+      name: "\u0643\u0644\u0627\u062A\u0634 \u0628\u0648\u0643\u0633",
+      badge: "NEW",
+      price: "230 \u062C\u0646\u064A\u0647",
+      cur: "230 \u062C\u0646\u064A\u0647",
+      img: bx_group_default2,
+      photos: [{ src: bx_group_default, alt: "\u0643\u0644\u0627\u062A\u0634 \u0628\u0648\u0643\u0633 \u0643\u0644 \u0627\u0644\u0623\u0644\u0648\u0627\u0646" }, { src: bx_black_default, alt: "\u0643\u0644\u0627\u062A\u0634 \u0628\u0648\u0643\u0633 \u0627\u0633\u0648\u062F" }, { src: bx_silver_default, alt: "\u0643\u0644\u0627\u062A\u0634 \u0628\u0648\u0643\u0633 \u0641\u0636\u064A" }, { src: bx_white_default, alt: "\u0643\u0644\u0627\u062A\u0634 \u0628\u0648\u0643\u0633 \u0627\u0628\u064A\u0636" }, { src: bx_white2_default, alt: "\u0643\u0644\u0627\u062A\u0634 \u0628\u0648\u0643\u0633 \u0627\u0628\u064A\u0636" }, { src: bx_wine_default, alt: "\u0643\u0644\u0627\u062A\u0634 \u0628\u0648\u0643\u0633 \u0646\u0628\u064A\u062A\u064A" }, { src: bx_wine2_default, alt: "\u0643\u0644\u0627\u062A\u0634 \u0628\u0648\u0643\u0633 \u0646\u0628\u064A\u062A\u064A" }, { src: bx_inside_default, alt: "\u0643\u0644\u0627\u062A\u0634 \u0628\u0648\u0643\u0633 \u0645\u0646 \u0627\u0644\u062F\u0627\u062E\u0644" }],
+      note: ["Size:22x13"],
+      options: { label: "\u0627\u0644\u0644\u0648\u0646", values: ["\u0627\u0633\u0648\u062F", "\u0641\u0636\u064A", "\u0627\u0628\u064A\u0636", "\u0646\u0628\u064A\u062A\u064A"], noun: "\u0627\u0644\u0644\u0648\u0646" },
+      byValue: {
+        "\u0627\u0633\u0648\u062F": { src: bx_black_default, thumb: bx_black_default2, alt: "\u0643\u0644\u0627\u062A\u0634 \u0628\u0648\u0643\u0633 \u0627\u0633\u0648\u062F" },
+        "\u0641\u0636\u064A": { src: bx_silver_default, thumb: bx_silver_default2, alt: "\u0643\u0644\u0627\u062A\u0634 \u0628\u0648\u0643\u0633 \u0641\u0636\u064A" },
+        "\u0627\u0628\u064A\u0636": { src: bx_white_default, thumb: bx_white_default2, alt: "\u0643\u0644\u0627\u062A\u0634 \u0628\u0648\u0643\u0633 \u0627\u0628\u064A\u0636" },
+        "\u0646\u0628\u064A\u062A\u064A": { src: bx_wine_default, thumb: bx_wine_default2, alt: "\u0643\u0644\u0627\u062A\u0634 \u0628\u0648\u0643\u0633 \u0646\u0628\u064A\u062A\u064A" }
+      }
+    },
+    {
+      id: "g12",
+      name: "\u0634\u0646\u0637\u0629 \u0627\u064A\u0645\u064A\u0644\u064A",
+      badge: "NEW",
+      price: "530 \u062C\u0646\u064A\u0647",
+      cur: "530 \u062C\u0646\u064A\u0647",
+      img: em_group_default2,
+      photos: [{ src: em_group_default, alt: "\u0634\u0646\u0637\u0629 \u0627\u064A\u0645\u064A\u0644\u064A \u0643\u0644 \u0627\u0644\u0623\u0644\u0648\u0627\u0646" }, { src: em_pink_default, alt: "\u0634\u0646\u0637\u0629 \u0627\u064A\u0645\u064A\u0644\u064A \u0628\u0645\u0628\u064A" }, { src: em_brown_default, alt: "\u0634\u0646\u0637\u0629 \u0627\u064A\u0645\u064A\u0644\u064A \u0628\u0646\u064A" }, { src: em_beige_default, alt: "\u0634\u0646\u0637\u0629 \u0627\u064A\u0645\u064A\u0644\u064A \u0628\u064A\u062C" }, { src: em_black_default, alt: "\u0634\u0646\u0637\u0629 \u0627\u064A\u0645\u064A\u0644\u064A \u0627\u0633\u0648\u062F" }, { src: em_black2_default, alt: "\u0634\u0646\u0637\u0629 \u0627\u064A\u0645\u064A\u0644\u064A \u0627\u0633\u0648\u062F" }, { src: em_blue_default, alt: "\u0634\u0646\u0637\u0629 \u0627\u064A\u0645\u064A\u0644\u064A \u0644\u0628\u0646\u064A" }, { src: em_inside_default, alt: "\u0634\u0646\u0637\u0629 \u0627\u064A\u0645\u064A\u0644\u064A \u0645\u0646 \u0627\u0644\u062F\u0627\u062E\u0644" }],
+      note: ["Size:25x17"],
+      options: { label: "\u0627\u0644\u0644\u0648\u0646", values: ["\u0628\u0645\u0628\u064A", "\u0628\u0646\u064A", "\u0628\u064A\u062C", "\u0627\u0633\u0648\u062F", "\u0644\u0628\u0646\u064A"], noun: "\u0627\u0644\u0644\u0648\u0646" },
+      byValue: {
+        "\u0628\u0645\u0628\u064A": { src: em_pink_default, thumb: em_pink_default2, alt: "\u0634\u0646\u0637\u0629 \u0627\u064A\u0645\u064A\u0644\u064A \u0628\u0645\u0628\u064A" },
+        "\u0628\u0646\u064A": { src: em_brown_default, thumb: em_brown_default2, alt: "\u0634\u0646\u0637\u0629 \u0627\u064A\u0645\u064A\u0644\u064A \u0628\u0646\u064A" },
+        "\u0628\u064A\u062C": { src: em_beige_default, thumb: em_beige_default2, alt: "\u0634\u0646\u0637\u0629 \u0627\u064A\u0645\u064A\u0644\u064A \u0628\u064A\u062C" },
+        "\u0627\u0633\u0648\u062F": { src: em_black_default, thumb: em_black_default2, alt: "\u0634\u0646\u0637\u0629 \u0627\u064A\u0645\u064A\u0644\u064A \u0627\u0633\u0648\u062F" },
+        "\u0644\u0628\u0646\u064A": { src: em_blue_default, thumb: em_blue_default2, alt: "\u0634\u0646\u0637\u0629 \u0627\u064A\u0645\u064A\u0644\u064A \u0644\u0628\u0646\u064A" }
+      }
+    },
     {
       id: "g11",
       name: "\u0643\u0644\u0627\u062A\u0634 miu",
