@@ -14498,6 +14498,132 @@ Error generating stack: ` + a.message + `
   // src/photos/t/bag-40x19.jpg
   var bag_40x19_default2 = "./assets/RHOYFNXW.jpg";
 
+  // src/photos/bag-40x19-b.jpg
+  var bag_40x19_b_default = "./assets/L37M22QK.jpg";
+
+  // src/photos/bag-40x19-wine.jpg
+  var bag_40x19_wine_default = "./assets/CLLNROWT.jpg";
+
+  // src/photos/t/bag-40x19-wine.jpg
+  var bag_40x19_wine_default2 = "./assets/UJ4AM66E.jpg";
+
+  // src/photos/bag-40x19-white.jpg
+  var bag_40x19_white_default = "./assets/JMJ3FMWQ.jpg";
+
+  // src/photos/t/bag-40x19-white.jpg
+  var bag_40x19_white_default2 = "./assets/EY65PERL.jpg";
+
+  // src/photos/bag-40x19-green.jpg
+  var bag_40x19_green_default = "./assets/AR2VMVDO.jpg";
+
+  // src/photos/t/bag-40x19-green.jpg
+  var bag_40x19_green_default2 = "./assets/ZLDBILXJ.jpg";
+
+  // src/photos/bag-40x19-beige.jpg
+  var bag_40x19_beige_default = "./assets/3UUMQ7UT.jpg";
+
+  // src/photos/t/bag-40x19-beige.jpg
+  var bag_40x19_beige_default2 = "./assets/KWRBOVPM.jpg";
+
+  // src/photos/bag-40x19-group.jpg
+  var bag_40x19_group_default = "./assets/JNLD7PMZ.jpg";
+
+  // src/photos/bag-26x16-beige-brown.jpg
+  var bag_26x16_beige_brown_default = "./assets/JW7L33Z7.jpg";
+
+  // src/photos/t/bag-26x16-beige-brown.jpg
+  var bag_26x16_beige_brown_default2 = "./assets/7SDAQGCN.jpg";
+
+  // src/photos/bag-26x16-beige-brown-b.jpg
+  var bag_26x16_beige_brown_b_default = "./assets/4WX6MYTG.jpg";
+
+  // src/photos/bag-26x16-beige-black.jpg
+  var bag_26x16_beige_black_default = "./assets/33RZW3U4.jpg";
+
+  // src/photos/t/bag-26x16-beige-black.jpg
+  var bag_26x16_beige_black_default2 = "./assets/ZBZ4AJVK.jpg";
+
+  // src/photos/bag-26x16-grey-black.jpg
+  var bag_26x16_grey_black_default = "./assets/ERUTGKBR.jpg";
+
+  // src/photos/t/bag-26x16-grey-black.jpg
+  var bag_26x16_grey_black_default2 = "./assets/3EIDU4XW.jpg";
+
+  // src/photos/bag-26x16-grey-black-b.jpg
+  var bag_26x16_grey_black_b_default = "./assets/HHVMHDRL.jpg";
+
+  // src/photos/bag-26x16-black-white.jpg
+  var bag_26x16_black_white_default = "./assets/DF34EQ2U.jpg";
+
+  // src/photos/t/bag-26x16-black-white.jpg
+  var bag_26x16_black_white_default2 = "./assets/CRY4PGRX.jpg";
+
+  // src/photos/bag-26x16-black-white-b.jpg
+  var bag_26x16_black_white_b_default = "./assets/APEYDJXB.jpg";
+
+  // src/photos/bag-26x16-cream.jpg
+  var bag_26x16_cream_default = "./assets/7HIXXKP7.jpg";
+
+  // src/photos/t/bag-26x16-cream.jpg
+  var bag_26x16_cream_default2 = "./assets/AEQGCITX.jpg";
+
+  // src/photos/bag-26x16-cream-b.jpg
+  var bag_26x16_cream_b_default = "./assets/3WNEHEHS.jpg";
+
+  // src/photos/bag-26x16-lv-brown.jpg
+  var bag_26x16_lv_brown_default = "./assets/X6ACWOAQ.jpg";
+
+  // src/photos/t/bag-26x16-lv-brown.jpg
+  var bag_26x16_lv_brown_default2 = "./assets/AXN6TO5V.jpg";
+
+  // src/photos/bag-26x16-lv-black.jpg
+  var bag_26x16_lv_black_default = "./assets/RX5IVXJY.jpg";
+
+  // src/photos/t/bag-26x16-lv-black.jpg
+  var bag_26x16_lv_black_default2 = "./assets/MTGV25LW.jpg";
+
+  // src/photos/bag-26x16-lv-black-b.jpg
+  var bag_26x16_lv_black_b_default = "./assets/HXELLWMV.jpg";
+
+  // src/photos/bag-26x16-group.jpg
+  var bag_26x16_group_default = "./assets/DRAXF5VB.jpg";
+
+  // src/photos/clutch-guess-black.jpg
+  var clutch_guess_black_default = "./assets/PHTJIV3N.jpg";
+
+  // src/photos/t/clutch-guess-black.jpg
+  var clutch_guess_black_default2 = "./assets/N5ZMZ2PP.jpg";
+
+  // src/photos/clutch-guess-silver.jpg
+  var clutch_guess_silver_default = "./assets/EH2BJJJC.jpg";
+
+  // src/photos/t/clutch-guess-silver.jpg
+  var clutch_guess_silver_default2 = "./assets/VV77YTCH.jpg";
+
+  // src/photos/clutch-guess-wine.jpg
+  var clutch_guess_wine_default = "./assets/IVYQ5TT3.jpg";
+
+  // src/photos/t/clutch-guess-wine.jpg
+  var clutch_guess_wine_default2 = "./assets/BFEXISQW.jpg";
+
+  // src/photos/clutch-guess-brown.jpg
+  var clutch_guess_brown_default = "./assets/YRSALVED.jpg";
+
+  // src/photos/t/clutch-guess-brown.jpg
+  var clutch_guess_brown_default2 = "./assets/TWUWJSND.jpg";
+
+  // src/photos/clutch-guess-greige.jpg
+  var clutch_guess_greige_default = "./assets/ZU2OUTNC.jpg";
+
+  // src/photos/t/clutch-guess-greige.jpg
+  var clutch_guess_greige_default2 = "./assets/JMQK6VEP.jpg";
+
+  // src/photos/clutch-guess-gold.jpg
+  var clutch_guess_gold_default = "./assets/5OZQCHNO.jpg";
+
+  // src/photos/t/clutch-guess-gold.jpg
+  var clutch_guess_gold_default2 = "./assets/UHN6CAXS.jpg";
+
   // src/photos/cmp-stals-anti.jpg
   var cmp_stals_anti_default = "./assets/LTU45ZP6.jpg";
 
@@ -17488,6 +17614,46 @@ Error generating stack: ` + a.message + `
   ];
   var BAG_PRODUCTS = [
     {
+      id: "g19",
+      code: "Code 19",
+      name: "\u0634\u0646\u0637\u0629",
+      badge: "NEW",
+      price: "270 \u062C\u0646\u064A\u0647",
+      cur: "270 \u062C\u0646\u064A\u0647",
+      img: bag_26x16_beige_brown_default2,
+      photos: [{ src: bag_26x16_beige_brown_default, alt: "\u0634\u0646\u0637\u0629 26x16 \u0628\u064A\u062C \xD7 \u0628\u0646\u064A" }, { src: bag_26x16_beige_brown_b_default, alt: "\u0634\u0646\u0637\u0629 26x16 \u0628\u064A\u062C \xD7 \u0628\u0646\u064A\u060C \u0632\u0627\u0648\u064A\u0629 \u062A\u0627\u0646\u064A\u0629" }, { src: bag_26x16_beige_black_default, alt: "\u0634\u0646\u0637\u0629 26x16 \u0628\u064A\u062C \xD7 \u0627\u0633\u0648\u062F" }, { src: bag_26x16_grey_black_default, alt: "\u0634\u0646\u0637\u0629 26x16 \u0631\u0645\u0627\u062F\u064A \xD7 \u0627\u0633\u0648\u062F" }, { src: bag_26x16_grey_black_b_default, alt: "\u0634\u0646\u0637\u0629 26x16 \u0631\u0645\u0627\u062F\u064A \xD7 \u0627\u0633\u0648\u062F\u060C \u0632\u0627\u0648\u064A\u0629 \u062A\u0627\u0646\u064A\u0629" }, { src: bag_26x16_black_white_default, alt: "\u0634\u0646\u0637\u0629 26x16 \u0627\u0633\u0648\u062F \xD7 \u0627\u0628\u064A\u0636" }, { src: bag_26x16_black_white_b_default, alt: "\u0634\u0646\u0637\u0629 26x16 \u0627\u0633\u0648\u062F \xD7 \u0627\u0628\u064A\u0636\u060C \u0632\u0627\u0648\u064A\u0629 \u062A\u0627\u0646\u064A\u0629" }, { src: bag_26x16_cream_default, alt: "\u0634\u0646\u0637\u0629 26x16 \u0643\u0631\u064A\u0645\u064A" }, { src: bag_26x16_cream_b_default, alt: "\u0634\u0646\u0637\u0629 26x16 \u0643\u0631\u064A\u0645\u064A\u060C \u0632\u0627\u0648\u064A\u0629 \u062A\u0627\u0646\u064A\u0629" }, { src: bag_26x16_lv_brown_default, alt: "\u0634\u0646\u0637\u0629 26x16 \u0628\u0646\u064A" }, { src: bag_26x16_lv_black_default, alt: "\u0634\u0646\u0637\u0629 26x16 \u0627\u0633\u0648\u062F" }, { src: bag_26x16_lv_black_b_default, alt: "\u0634\u0646\u0637\u0629 26x16 \u0627\u0633\u0648\u062F\u060C \u0632\u0627\u0648\u064A\u0629 \u062A\u0627\u0646\u064A\u0629" }, { src: bag_26x16_group_default, alt: "\u0634\u0646\u0637\u0629 26x16 \u0643\u0644 \u0627\u0644\u0623\u0644\u0648\u0627\u0646" }],
+      note: ["Size:26x16"],
+      options: { label: "\u0627\u0644\u0644\u0648\u0646", values: ["\u0628\u064A\u062C \xD7 \u0628\u0646\u064A", "\u0628\u064A\u062C \xD7 \u0627\u0633\u0648\u062F", "\u0631\u0645\u0627\u062F\u064A \xD7 \u0627\u0633\u0648\u062F", "\u0627\u0633\u0648\u062F \xD7 \u0627\u0628\u064A\u0636", "\u0643\u0631\u064A\u0645\u064A", "\u0628\u0646\u064A", "\u0627\u0633\u0648\u062F"], noun: "\u0627\u0644\u0644\u0648\u0646" },
+      byValue: {
+        "\u0628\u064A\u062C \xD7 \u0628\u0646\u064A": { src: bag_26x16_beige_brown_default, thumb: bag_26x16_beige_brown_default2, alt: "\u0634\u0646\u0637\u0629 26x16 \u0628\u064A\u062C \xD7 \u0628\u0646\u064A" },
+        "\u0628\u064A\u062C \xD7 \u0627\u0633\u0648\u062F": { src: bag_26x16_beige_black_default, thumb: bag_26x16_beige_black_default2, alt: "\u0634\u0646\u0637\u0629 26x16 \u0628\u064A\u062C \xD7 \u0627\u0633\u0648\u062F" },
+        "\u0631\u0645\u0627\u062F\u064A \xD7 \u0627\u0633\u0648\u062F": { src: bag_26x16_grey_black_default, thumb: bag_26x16_grey_black_default2, alt: "\u0634\u0646\u0637\u0629 26x16 \u0631\u0645\u0627\u062F\u064A \xD7 \u0627\u0633\u0648\u062F" },
+        "\u0627\u0633\u0648\u062F \xD7 \u0627\u0628\u064A\u0636": { src: bag_26x16_black_white_default, thumb: bag_26x16_black_white_default2, alt: "\u0634\u0646\u0637\u0629 26x16 \u0627\u0633\u0648\u062F \xD7 \u0627\u0628\u064A\u0636" },
+        "\u0643\u0631\u064A\u0645\u064A": { src: bag_26x16_cream_default, thumb: bag_26x16_cream_default2, alt: "\u0634\u0646\u0637\u0629 26x16 \u0643\u0631\u064A\u0645\u064A" },
+        "\u0628\u0646\u064A": { src: bag_26x16_lv_brown_default, thumb: bag_26x16_lv_brown_default2, alt: "\u0634\u0646\u0637\u0629 26x16 \u0628\u0646\u064A" },
+        "\u0627\u0633\u0648\u062F": { src: bag_26x16_lv_black_default, thumb: bag_26x16_lv_black_default2, alt: "\u0634\u0646\u0637\u0629 26x16 \u0627\u0633\u0648\u062F" }
+      }
+    },
+    {
+      id: "g20",
+      code: "Code 20",
+      name: "\u0643\u0644\u0627\u062A\u0634 Guess",
+      badge: "NEW",
+      price: "180 \u062C\u0646\u064A\u0647",
+      cur: "180 \u062C\u0646\u064A\u0647",
+      img: clutch_guess_black_default2,
+      photos: [{ src: clutch_guess_black_default, alt: "\u0643\u0644\u0627\u062A\u0634 Guess \u0627\u0633\u0648\u062F" }, { src: clutch_guess_silver_default, alt: "\u0643\u0644\u0627\u062A\u0634 Guess \u0641\u0636\u064A" }, { src: clutch_guess_wine_default, alt: "\u0643\u0644\u0627\u062A\u0634 Guess \u0646\u0628\u064A\u062A\u064A" }, { src: clutch_guess_brown_default, alt: "\u0643\u0644\u0627\u062A\u0634 Guess \u0628\u0646\u064A \u063A\u0627\u0645\u0642" }, { src: clutch_guess_greige_default, alt: "\u0643\u0644\u0627\u062A\u0634 Guess \u062C\u0631\u064A\u062C" }, { src: clutch_guess_gold_default, alt: "\u0643\u0644\u0627\u062A\u0634 Guess \u062F\u0647\u0628\u064A" }],
+      options: { label: "\u0627\u0644\u0644\u0648\u0646", values: ["\u0627\u0633\u0648\u062F", "\u0641\u0636\u064A", "\u0646\u0628\u064A\u062A\u064A", "\u0628\u0646\u064A \u063A\u0627\u0645\u0642", "\u062C\u0631\u064A\u062C", "\u062F\u0647\u0628\u064A"], noun: "\u0627\u0644\u0644\u0648\u0646" },
+      byValue: {
+        "\u0627\u0633\u0648\u062F": { src: clutch_guess_black_default, thumb: clutch_guess_black_default2, alt: "\u0643\u0644\u0627\u062A\u0634 Guess \u0627\u0633\u0648\u062F" },
+        "\u0641\u0636\u064A": { src: clutch_guess_silver_default, thumb: clutch_guess_silver_default2, alt: "\u0643\u0644\u0627\u062A\u0634 Guess \u0641\u0636\u064A" },
+        "\u0646\u0628\u064A\u062A\u064A": { src: clutch_guess_wine_default, thumb: clutch_guess_wine_default2, alt: "\u0643\u0644\u0627\u062A\u0634 Guess \u0646\u0628\u064A\u062A\u064A" },
+        "\u0628\u0646\u064A \u063A\u0627\u0645\u0642": { src: clutch_guess_brown_default, thumb: clutch_guess_brown_default2, alt: "\u0643\u0644\u0627\u062A\u0634 Guess \u0628\u0646\u064A \u063A\u0627\u0645\u0642" },
+        "\u062C\u0631\u064A\u062C": { src: clutch_guess_greige_default, thumb: clutch_guess_greige_default2, alt: "\u0643\u0644\u0627\u062A\u0634 Guess \u062C\u0631\u064A\u062C" },
+        "\u062F\u0647\u0628\u064A": { src: clutch_guess_gold_default, thumb: clutch_guess_gold_default2, alt: "\u0643\u0644\u0627\u062A\u0634 Guess \u062F\u0647\u0628\u064A" }
+      }
+    },
+    {
       id: "g18",
       code: "Code 18",
       name: "\u0634\u0646\u0637\u0629",
@@ -17495,15 +17661,15 @@ Error generating stack: ` + a.message + `
       price: "250 \u062C\u0646\u064A\u0647",
       cur: "250 \u062C\u0646\u064A\u0647",
       img: bag_40x19_default2,
-      photos: [{ src: bag_40x19_default, alt: "\u0634\u0646\u0637\u0629 40x19 \u0628\u0646\u064A \u063A\u0627\u0645\u0642" }, { src: bag40x19_b, alt: "\u0634\u0646\u0637\u0629 40x19 \u0628\u0646\u064A \u063A\u0627\u0645\u0642\u060C \u0632\u0627\u0648\u064A\u0629 \u062A\u0627\u0646\u064A\u0629" }, { src: bag40x19_wine, alt: "\u0634\u0646\u0637\u0629 40x19 \u0646\u0628\u064A\u062A\u064A" }, { src: bag40x19_white, alt: "\u0634\u0646\u0637\u0629 40x19 \u0627\u0628\u064A\u0636" }, { src: bag40x19_green, alt: "\u0634\u0646\u0637\u0629 40x19 \u0632\u064A\u062A\u064A" }, { src: bag40x19_beige, alt: "\u0634\u0646\u0637\u0629 40x19 \u0628\u064A\u062C" }, { src: bag40x19_group, alt: "\u0634\u0646\u0637\u0629 40x19 \u0643\u0644 \u0627\u0644\u0623\u0644\u0648\u0627\u0646" }],
+      photos: [{ src: bag_40x19_default, alt: "\u0634\u0646\u0637\u0629 40x19 \u0628\u0646\u064A \u063A\u0627\u0645\u0642" }, { src: bag_40x19_b_default, alt: "\u0634\u0646\u0637\u0629 40x19 \u0628\u0646\u064A \u063A\u0627\u0645\u0642\u060C \u0632\u0627\u0648\u064A\u0629 \u062A\u0627\u0646\u064A\u0629" }, { src: bag_40x19_wine_default, alt: "\u0634\u0646\u0637\u0629 40x19 \u0646\u0628\u064A\u062A\u064A" }, { src: bag_40x19_white_default, alt: "\u0634\u0646\u0637\u0629 40x19 \u0627\u0628\u064A\u0636" }, { src: bag_40x19_green_default, alt: "\u0634\u0646\u0637\u0629 40x19 \u0632\u064A\u062A\u064A" }, { src: bag_40x19_beige_default, alt: "\u0634\u0646\u0637\u0629 40x19 \u0628\u064A\u062C" }, { src: bag_40x19_group_default, alt: "\u0634\u0646\u0637\u0629 40x19 \u0643\u0644 \u0627\u0644\u0623\u0644\u0648\u0627\u0646" }],
       note: ["Size:40x19"],
       options: { label: "\u0627\u0644\u0644\u0648\u0646", values: ["\u0628\u0646\u064A \u063A\u0627\u0645\u0642", "\u0646\u0628\u064A\u062A\u064A", "\u0627\u0628\u064A\u0636", "\u0632\u064A\u062A\u064A", "\u0628\u064A\u062C"], noun: "\u0627\u0644\u0644\u0648\u0646" },
       byValue: {
         "\u0628\u0646\u064A \u063A\u0627\u0645\u0642": { src: bag_40x19_default, thumb: bag_40x19_default2, alt: "\u0634\u0646\u0637\u0629 40x19 \u0628\u0646\u064A \u063A\u0627\u0645\u0642" },
-        "\u0646\u0628\u064A\u062A\u064A": { src: bag40x19_wine, thumb: t_bag40x19_wine, alt: "\u0634\u0646\u0637\u0629 40x19 \u0646\u0628\u064A\u062A\u064A" },
-        "\u0627\u0628\u064A\u0636": { src: bag40x19_white, thumb: t_bag40x19_white, alt: "\u0634\u0646\u0637\u0629 40x19 \u0627\u0628\u064A\u0636" },
-        "\u0632\u064A\u062A\u064A": { src: bag40x19_green, thumb: t_bag40x19_green, alt: "\u0634\u0646\u0637\u0629 40x19 \u0632\u064A\u062A\u064A" },
-        "\u0628\u064A\u062C": { src: bag40x19_beige, thumb: t_bag40x19_beige, alt: "\u0634\u0646\u0637\u0629 40x19 \u0628\u064A\u062C" }
+        "\u0646\u0628\u064A\u062A\u064A": { src: bag_40x19_wine_default, thumb: bag_40x19_wine_default2, alt: "\u0634\u0646\u0637\u0629 40x19 \u0646\u0628\u064A\u062A\u064A" },
+        "\u0627\u0628\u064A\u0636": { src: bag_40x19_white_default, thumb: bag_40x19_white_default2, alt: "\u0634\u0646\u0637\u0629 40x19 \u0627\u0628\u064A\u0636" },
+        "\u0632\u064A\u062A\u064A": { src: bag_40x19_green_default, thumb: bag_40x19_green_default2, alt: "\u0634\u0646\u0637\u0629 40x19 \u0632\u064A\u062A\u064A" },
+        "\u0628\u064A\u062C": { src: bag_40x19_beige_default, thumb: bag_40x19_beige_default2, alt: "\u0634\u0646\u0637\u0629 40x19 \u0628\u064A\u062C" }
       }
     },
     {
