@@ -17495,8 +17495,16 @@ Error generating stack: ` + a.message + `
       price: "250 \u062C\u0646\u064A\u0647",
       cur: "250 \u062C\u0646\u064A\u0647",
       img: bag_40x19_default2,
-      photos: [{ src: bag_40x19_default, alt: "\u0634\u0646\u0637\u0629 40x19" }],
-      note: ["Size:40x19"]
+      photos: [{ src: bag_40x19_default, alt: "\u0634\u0646\u0637\u0629 40x19 \u0628\u0646\u064A \u063A\u0627\u0645\u0642" }, { src: bag40x19_b, alt: "\u0634\u0646\u0637\u0629 40x19 \u0628\u0646\u064A \u063A\u0627\u0645\u0642\u060C \u0632\u0627\u0648\u064A\u0629 \u062A\u0627\u0646\u064A\u0629" }, { src: bag40x19_wine, alt: "\u0634\u0646\u0637\u0629 40x19 \u0646\u0628\u064A\u062A\u064A" }, { src: bag40x19_white, alt: "\u0634\u0646\u0637\u0629 40x19 \u0627\u0628\u064A\u0636" }, { src: bag40x19_green, alt: "\u0634\u0646\u0637\u0629 40x19 \u0632\u064A\u062A\u064A" }, { src: bag40x19_beige, alt: "\u0634\u0646\u0637\u0629 40x19 \u0628\u064A\u062C" }, { src: bag40x19_group, alt: "\u0634\u0646\u0637\u0629 40x19 \u0643\u0644 \u0627\u0644\u0623\u0644\u0648\u0627\u0646" }],
+      note: ["Size:40x19"],
+      options: { label: "\u0627\u0644\u0644\u0648\u0646", values: ["\u0628\u0646\u064A \u063A\u0627\u0645\u0642", "\u0646\u0628\u064A\u062A\u064A", "\u0627\u0628\u064A\u0636", "\u0632\u064A\u062A\u064A", "\u0628\u064A\u062C"], noun: "\u0627\u0644\u0644\u0648\u0646" },
+      byValue: {
+        "\u0628\u0646\u064A \u063A\u0627\u0645\u0642": { src: bag_40x19_default, thumb: bag_40x19_default2, alt: "\u0634\u0646\u0637\u0629 40x19 \u0628\u0646\u064A \u063A\u0627\u0645\u0642" },
+        "\u0646\u0628\u064A\u062A\u064A": { src: bag40x19_wine, thumb: t_bag40x19_wine, alt: "\u0634\u0646\u0637\u0629 40x19 \u0646\u0628\u064A\u062A\u064A" },
+        "\u0627\u0628\u064A\u0636": { src: bag40x19_white, thumb: t_bag40x19_white, alt: "\u0634\u0646\u0637\u0629 40x19 \u0627\u0628\u064A\u0636" },
+        "\u0632\u064A\u062A\u064A": { src: bag40x19_green, thumb: t_bag40x19_green, alt: "\u0634\u0646\u0637\u0629 40x19 \u0632\u064A\u062A\u064A" },
+        "\u0628\u064A\u062C": { src: bag40x19_beige, thumb: t_bag40x19_beige, alt: "\u0634\u0646\u0637\u0629 40x19 \u0628\u064A\u062C" }
+      }
     },
     {
       id: "g15",
