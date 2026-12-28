@@ -14492,6 +14492,12 @@ Error generating stack: ` + a.message + `
   // src/photos/t/combo-teddy.jpg
   var combo_teddy_default2 = "./assets/2WCB2FZY.jpg";
 
+  // src/photos/bag-40x19.jpg
+  var bag_40x19_default = "./assets/R3U7OYWN.jpg";
+
+  // src/photos/t/bag-40x19.jpg
+  var bag_40x19_default2 = "./assets/RHOYFNXW.jpg";
+
   // src/photos/cmp-stals-anti.jpg
   var cmp_stals_anti_default = "./assets/LTU45ZP6.jpg";
 
@@ -17481,6 +17487,17 @@ Error generating stack: ` + a.message + `
     "\u0645\u0648\u0646\u0648\u062C\u0631\u0627\u0645 \u0623\u0648\u0641 \u0648\u0627\u064A\u062A"
   ];
   var BAG_PRODUCTS = [
+    {
+      id: "g18",
+      code: "Code 18",
+      name: "\u0634\u0646\u0637\u0629",
+      badge: "NEW",
+      price: "250 \u062C\u0646\u064A\u0647",
+      cur: "250 \u062C\u0646\u064A\u0647",
+      img: bag_40x19_default2,
+      photos: [{ src: bag_40x19_default, alt: "\u0634\u0646\u0637\u0629 40x19" }],
+      note: ["Size:40x19"]
+    },
     {
       id: "g15",
       code: "Code 1",
