@@ -14588,6 +14588,12 @@ Error generating stack: ` + a.message + `
   // src/photos/t/acc-eye-heart.jpg
   var acc_eye_heart_default2 = "./assets/P3NRITG5.jpg";
 
+  // src/photos/acc-eye-drops.jpg
+  var acc_eye_drops_default = "./assets/77QGSVZD.jpg";
+
+  // src/photos/t/acc-eye-drops.jpg
+  var acc_eye_drops_default2 = "./assets/GDNUOEO7.jpg";
+
   // src/photos/bag-26x16-beige-brown.jpg
   var bag_26x16_beige_brown_default = "./assets/VNQLFWQC.jpg";
 
@@ -17432,6 +17438,7 @@ Error generating stack: ` + a.message + `
     "\u062F\u0648\u0633\u064A \u0627\u0628\u0639\u062A\u064A \u0627\u0644\u0637\u0644\u0628\u060C \u0647\u062A\u0641\u062A\u062D \u0631\u0633\u0627\u0644\u0629 \u0648\u0627\u062A\u0633\u0627\u0628 \u0641\u064A\u0647\u0627 \u0627\u0644\u0637\u0644\u0628 \u0648\u0627\u0644\u0634\u062D\u0646 \u0648\u0627\u0644\u0625\u062C\u0645\u0627\u0644\u064A \u0648\u0637\u0631\u064A\u0642\u0629 \u0627\u0644\u062F\u0641\u0639\u060C \u0648\u0643\u0645\u0644\u064A \u0627\u0633\u0645\u0643 \u0648\u0639\u0646\u0648\u0627\u0646\u0643 \u0648\u0631\u0642\u0645\u064A\u0646 \u0645\u0648\u0628\u0627\u064A\u0644."
   ];
   var ACC_PRODUCTS = [
+    { id: "p46", name: "\u0633\u0644\u0633\u0644\u0647 \u0639\u064A\u0646 \u0648\u062F\u0644\u0627\u064A\u0627\u062A", sec: "chain", badge: "NEW", price: "150 \u062C\u0646\u064A\u0647", cur: "150 \u062C\u0646\u064A\u0647", img: acc_eye_drops_default2, photos: [{ src: acc_eye_drops_default, alt: "\u0633\u0644\u0633\u0644\u0647 \u0639\u064A\u0646 \u0648\u062F\u0644\u0627\u064A\u0627\u062A\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }] },
     { id: "p45", name: "\u0633\u0644\u0627\u0633\u0644 \u0639\u064A\u0646\u{1F441}\uFE0F\u0648\u0642\u0644\u0628", sec: "chain", badge: "NEW", price: "150 \u062C\u0646\u064A\u0647", cur: "150 \u062C\u0646\u064A\u0647", img: acc_eye_heart_default2, photos: [{ src: acc_eye_heart_default, alt: "\u0633\u0644\u0627\u0633\u0644 \u0639\u064A\u0646\u{1F441}\uFE0F\u0648\u0642\u0644\u0628\u060C \u0627\u0644\u0623\u0631\u0642\u0627\u0645 1-3 \u0639\u0644\u0649 \u0627\u0644\u0635\u0648\u0631\u0629" }], options: { label: "\u0627\u0644\u0631\u0642\u0645", values: ["1", "2", "3"], noun: "\u0627\u0644\u0631\u0642\u0645" } },
     { id: "p44", name: "\u0633\u0644\u0633\u0644\u0629 \u{1F441}\uFE0F", sec: "chain", badge: "NEW", price: "150 \u062C\u0646\u064A\u0647", cur: "150 \u062C\u0646\u064A\u0647", img: acc_eye_default2, photos: [{ src: acc_eye_default, alt: "\u0633\u0644\u0633\u0644\u0629 \u{1F441}\uFE0F\u060C \u0635\u0648\u0631\u0629 1 \u0645\u0646 1" }] },
     {
