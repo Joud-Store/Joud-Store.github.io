@@ -17483,6 +17483,7 @@ Error generating stack: ` + a.message + `
   var BAG_PRODUCTS = [
     {
       id: "g15",
+      code: "Code 1",
       name: "\u0634\u0646\u0637\u0629 \u0632\u0627\u0631\u0627 \u0645\u064A\u0646\u064A",
       badge: "NEW",
       price: "190 \u062C\u0646\u064A\u0647",
@@ -17504,6 +17505,7 @@ Error generating stack: ` + a.message + `
     },
     {
       id: "g16",
+      code: "Code 2",
       name: "\u0634\u0646\u0637\u0629 \u0632\u0627\u0631\u0627",
       badge: "NEW",
       price: "270 \u062C\u0646\u064A\u0647",
@@ -17526,6 +17528,7 @@ Error generating stack: ` + a.message + `
     },
     {
       id: "g14",
+      code: "Code 3",
       name: "\u0634\u0646\u0637\u0629 \u0633\u0644\u0627\u0648\u062A\u0634",
       badge: "NEW",
       price: "260 \u062C\u0646\u064A\u0647",
@@ -17546,6 +17549,7 @@ Error generating stack: ` + a.message + `
     },
     {
       id: "g13",
+      code: "Code 4",
       name: "\u0643\u0644\u0627\u062A\u0634 \u0628\u0648\u0643\u0633",
       badge: "NEW",
       price: "230 \u062C\u0646\u064A\u0647",
@@ -17563,6 +17567,7 @@ Error generating stack: ` + a.message + `
     },
     {
       id: "g12",
+      code: "Code 5",
       name: "\u0634\u0646\u0637\u0629 \u0627\u064A\u0645\u064A\u0644\u064A",
       badge: "NEW",
       price: "530 \u062C\u0646\u064A\u0647",
@@ -17581,6 +17586,7 @@ Error generating stack: ` + a.message + `
     },
     {
       id: "g11",
+      code: "Code 6",
       name: "\u0643\u0644\u0627\u062A\u0634 miu",
       badge: "NEW",
       price: "170 \u062C\u0646\u064A\u0647",
@@ -17601,6 +17607,7 @@ Error generating stack: ` + a.message + `
     },
     {
       id: "g10",
+      code: "Code 7",
       name: "\u0634\u0646\u0637\u0629 \u0628\u064A\u0631\u0643\u0646",
       badge: "NEW",
       price: "270 \u062C\u0646\u064A\u0647",
@@ -17618,6 +17625,7 @@ Error generating stack: ` + a.message + `
     },
     {
       id: "g9",
+      code: "Code 8",
       name: "\u0627\u0648\u062E\u062A\u064A\u0646",
       badge: "NEW",
       price: "270 \u062C\u0646\u064A\u0647",
@@ -17635,6 +17643,7 @@ Error generating stack: ` + a.message + `
     },
     {
       id: "g8",
+      code: "Code 9",
       name: "\u0634\u0646\u0637\u0629 \u06A4\u064A",
       badge: "NEW",
       price: "220 \u062C\u0646\u064A\u0647",
@@ -17655,6 +17664,7 @@ Error generating stack: ` + a.message + `
     },
     {
       id: "g7",
+      code: "Code 10",
       name: "\u0634\u0646\u0637\u0629 \u0634\u064A \u0627\u0646",
       badge: "NEW",
       price: "220 \u062C\u0646\u064A\u0647",
@@ -17672,6 +17682,7 @@ Error generating stack: ` + a.message + `
     },
     {
       id: "g6",
+      code: "Code 11",
       name: "\u0643\u0644\u0627\u062A\u0634 \u0633\u0648\u0627\u0631\u064A\u0647",
       badge: "NEW",
       price: "175 \u062C\u0646\u064A\u0647",
@@ -17690,6 +17701,7 @@ Error generating stack: ` + a.message + `
     },
     {
       id: "g5",
+      code: "Code 12",
       name: "\u0634\u0646\u0637\u0629",
       badge: "NEW",
       price: "175 \u062C\u0646\u064A\u0647",
@@ -17711,6 +17723,7 @@ Error generating stack: ` + a.message + `
     },
     {
       id: "g4",
+      code: "Code 13",
       name: "\u0634\u0646\u0637\u0629",
       badge: "NEW",
       price: "260 \u062C\u0646\u064A\u0647",
@@ -17729,6 +17742,7 @@ Error generating stack: ` + a.message + `
     },
     {
       id: "g3",
+      code: "Code 14",
       name: "\u0634\u0646\u0637\u0629 LV",
       badge: "NEW",
       price: "270 \u062C\u0646\u064A\u0647",
@@ -17749,6 +17763,7 @@ Error generating stack: ` + a.message + `
     },
     {
       id: "g2",
+      code: "Code 15",
       name: "\u0634\u0646\u0637\u0629",
       badge: "NEW",
       price: "270 \u062C\u0646\u064A\u0647",
@@ -17769,6 +17784,7 @@ Error generating stack: ` + a.message + `
     },
     {
       id: "g1",
+      code: "Code 16",
       name: "\u0634\u0646\u0637\u0629",
       badge: "Best Seller",
       price: "250 \u062C\u0646\u064A\u0647",
@@ -17792,6 +17808,7 @@ Error generating stack: ` + a.message + `
     },
     {
       id: "w1",
+      code: "Code 17",
       name: "\u0648\u0627\u0644\u064A\u062A",
       price: "150 \u062C\u0646\u064A\u0647",
       cur: "150 \u062C\u0646\u064A\u0647",
@@ -17848,7 +17865,7 @@ Error generating stack: ` + a.message + `
     const dueNow = pay === "insta_half" ? deposit : total;
     const dueLater = total - dueNow;
     const itemLines = items.map((i, n) => {
-      let line = n + 1 + ") " + i.name + "\n\u0627\u0644\u0643\u0645\u064A\u0629: " + i.q + "\n\u0627\u0644\u0633\u0639\u0631: " + num(i.cur) + " \u062C\u0646\u064A\u0647 \u0644\u0644\u0642\u0637\u0639\u0629 = " + num(i.cur) * i.q + " \u062C\u0646\u064A\u0647";
+      let line = n + 1 + ") " + (i.code ? i.code + " \xB7 " : "") + i.name + "\n\u0627\u0644\u0643\u0645\u064A\u0629: " + i.q + "\n\u0627\u0644\u0633\u0639\u0631: " + num(i.cur) + " \u062C\u0646\u064A\u0647 \u0644\u0644\u0642\u0637\u0639\u0629 = " + num(i.cur) * i.q + " \u062C\u0646\u064A\u0647";
       if (i.choice && i.choice.value) line += "\n" + i.choice.label + ": " + i.choice.value;
       if (i.choice2 && i.choice2.value) line += "\n" + i.choice2.label + ": " + i.choice2.value;
       if (i.choice3 && i.choice3.value) line += "\n" + i.choice3.label + ": " + i.choice3.value;
@@ -17903,6 +17920,7 @@ Error generating stack: ` + a.message + `
         p.tag ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "joud-tag", children: p.tag }) : null,
         p.badge ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "joud-new", children: p.badge }) : null,
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-gname", children: p.name }),
+        p.code ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-gcode", dir: "ltr", children: p.code }) : null,
         p.note ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "joud-gnote", children: p.note.map((t, n22) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { dir: "auto", children: t }, n22)) }) : null,
         p.options ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", { className: "joud-opt", children: [
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: p.options.label }),
@@ -18011,7 +18029,7 @@ Error generating stack: ` + a.message + `
       const choice4 = p.text2 ? { label: p.text2.label, value: opts[pkey(p) + "::t2"] || "" } : void 0;
       const oi2 = p.options && p.options.prices ? p.options.values.indexOf(chosen) : -1;
       const cur = oi2 >= 0 ? p.options.prices[oi2] : p.cur;
-      return { name: p.name, cur, q: cart[pkey(p)], choice, choice2, choice3, choice4 };
+      return { name: p.name, code: p.code, cur, q: cart[pkey(p)], choice, choice2, choice3, choice4 };
     });
     const pieces = lines.reduce((a, i) => a + i.q, 0);
     const total = lines.reduce((a, i) => a + num(i.cur) * i.q, 0);
@@ -18089,6 +18107,7 @@ Error generating stack: ` + a.message + `
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", { className: "joud-ordlist", children: lines.map((l, li2) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [
         /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
+          l.code ? l.code + " \xB7 " : "",
           l.name,
           l.choice && l.choice.value ? " \u2014 " + l.choice.label + " " + l.choice.value : "",
           l.choice2 && l.choice2.value ? " \xB7 " + l.choice2.label + " " + l.choice2.value : "",

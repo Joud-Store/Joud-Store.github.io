@@ -1592,6 +1592,24 @@ body {
   margin: 16px 6px 0;
   line-height: 1.8;
 }
+.joud-gcode {
+  display: block;
+  width: 100%;
+  text-align: center;
+  direction: ltr;
+  font-family:
+    "GT-America-Standard-Medium",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .16em;
+  line-height: 1.4;
+  color: var(--n-ink);
+  opacity: .82;
+  margin-top: -3px;
+}
 
 html, body, #root { position: static !important; height: auto !important; min-height: 100% !important; overflow: visible !important; }
 .joud-bar { position: fixed !important; bottom: 12px !important; top: auto !important; }
